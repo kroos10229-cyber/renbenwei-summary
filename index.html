@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>张中南教授人本位医疗培训体系 · 2025年12月完整总结</title>
+<title>张中南教授人本位医疗培训体系 · 完整详细版</title>
 <style>
   :root {
     --primary: #1a3a5c;
@@ -29,144 +29,79 @@
     background: var(--bg);
     color: var(--text);
     line-height: 1.8;
+    font-size: 15px;
   }
-
-  /* ── HERO ── */
   .hero {
     background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
-    color: #fff;
-    padding: 60px 24px 50px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
+    color: #fff; padding: 60px 24px 50px; text-align: center; position: relative; overflow: hidden;
   }
   .hero::after {
-    content: '';
-    position: absolute;
-    bottom: -60px; left: -10%;
-    width: 120%; height: 120px;
-    background: var(--bg);
-    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    content: ''; position: absolute; bottom: -60px; left: -10%;
+    width: 120%; height: 120px; background: var(--bg); border-radius: 50% 50% 0 0 / 100% 100% 0 0;
   }
   .hero h1 { font-size: 2.2rem; font-weight: 700; letter-spacing: 0.05em; position: relative; z-index: 1; }
-  .hero .subtitle {
-    font-size: 1rem; opacity: .85; margin-top: 12px;
-    position: relative; z-index: 1;
-  }
-  .hero .meta {
-    font-size: .85rem; opacity: .7; margin-top: 8px;
-    position: relative; z-index: 1;
-  }
-
-  /* ── NAV ── */
+  .hero .subtitle { font-size: 1rem; opacity: .85; margin-top: 12px; position: relative; z-index: 1; }
+  .hero .meta { font-size: .85rem; opacity: .7; margin-top: 8px; position: relative; z-index: 1; }
   .nav {
     position: sticky; top: 0; z-index: 100;
-    background: rgba(255,255,255,.95);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
-    padding: 0 16px;
-    overflow-x: auto;
-    white-space: nowrap;
-    -webkit-overflow-scrolling: touch;
+    background: rgba(255,255,255,.95); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border); padding: 0 16px;
+    overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;
   }
   .nav a {
-    display: inline-block;
-    padding: 14px 12px;
-    color: var(--text-light);
-    text-decoration: none;
-    font-size: .85rem;
-    transition: color .2s, border-color .2s;
-    border-bottom: 2px solid transparent;
+    display: inline-block; padding: 14px 10px; color: var(--text-light);
+    text-decoration: none; font-size: .82rem;
+    transition: color .2s, border-color .2s; border-bottom: 2px solid transparent;
   }
   .nav a:hover, .nav a.active { color: var(--primary); border-color: var(--primary); }
-
-  /* ── LAYOUT ── */
-  .container { max-width: 920px; margin: 0 auto; padding: 0 20px; }
-
-  /* ── SECTIONS ── */
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
   section { padding: 48px 0; border-bottom: 1px solid var(--border); }
   section:last-child { border-bottom: none; }
   h2 {
     font-size: 1.5rem; color: var(--primary);
     margin-bottom: 24px; padding-bottom: 8px;
-    border-bottom: 3px solid var(--accent);
-    display: inline-block;
+    border-bottom: 3px solid var(--accent); display: inline-block;
   }
-  h3 {
-    font-size: 1.15rem; color: var(--primary-light);
-    margin: 28px 0 12px;
-  }
-  h4 {
-    font-size: 1rem; color: var(--text);
-    margin: 20px 0 8px;
-  }
+  h3 { font-size: 1.15rem; color: var(--primary-light); margin: 28px 0 12px; }
+  h4 { font-size: 1rem; color: var(--text); margin: 20px 0 8px; }
   p, li { font-size: .95rem; }
   ul, ol { padding-left: 24px; margin: 8px 0 16px; }
   li { margin-bottom: 4px; }
-
-  /* ── QUOTE ── */
   .quote {
-    background: var(--quote-bg);
-    border-left: 4px solid var(--quote-border);
-    padding: 16px 20px;
-    margin: 16px 0;
-    border-radius: 0 6px 6px 0;
-    font-size: .95rem;
-    color: #555;
+    background: var(--quote-bg); border-left: 4px solid var(--quote-border);
+    padding: 16px 20px; margin: 16px 0;
+    border-radius: 0 6px 6px 0; font-size: .93rem; color: #555;
   }
   .quote::before { content: '"'; color: var(--accent); font-size: 1.2rem; font-weight: 700; }
   .quote::after  { content: '"'; color: var(--accent); font-size: 1.2rem; font-weight: 700; }
-
-  /* ── TAGS ── */
   .tag {
-    display: inline-block;
-    padding: 2px 10px;
-    border-radius: 12px;
-    font-size: .75rem;
-    font-weight: 600;
-    color: #fff;
-    margin-right: 4px;
+    display: inline-block; padding: 2px 10px; border-radius: 12px;
+    font-size: .75rem; font-weight: 600; color: #fff; margin-right: 4px;
   }
-  .tag-theory    { background: var(--tag-theory); }
-  .tag-clinical  { background: var(--tag-clinical); }
-  .tag-nursing   { background: var(--tag-nursing); }
-  .tag-management{ background: var(--tag-management); }
-  .tag-marketing { background: var(--tag-marketing); }
-
-  /* ── TABLE ── */
+  .tag-theory    { background: #d35400; }
+  .tag-clinical  { background: #2980b9; }
+  .tag-nursing   { background: #27ae60; }
+  .tag-management{ background: #8e44ad; }
+  .tag-marketing { background: #16a085; }
   table {
     width: 100%; border-collapse: collapse;
-    margin: 16px 0; font-size: .88rem;
+    margin: 16px 0; font-size: .87rem;
   }
-  th, td {
-    border: 1px solid var(--border);
-    padding: 10px 12px; text-align: left;
-  }
-  th {
-    background: var(--primary);
-    color: #fff; font-weight: 600;
-  }
+  th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+  th { background: var(--primary); color: #fff; font-weight: 600; }
   tr:nth-child(even) td { background: #fafaf8; }
-
-  /* ── CARD GRID ── */
   .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 16px;
-    margin: 16px 0;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px; margin: 16px 0;
   }
   .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px;
-    transition: box-shadow .2s;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 20px; transition: box-shadow .2s;
   }
   .card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
   .card h4 { margin-top: 0; font-size: .95rem; }
   .card p { font-size: .85rem; color: var(--text-light); margin-top: 6px; }
-
-  /* ── TIMELINE ── */
   .timeline { position: relative; padding: 16px 0; }
   .timeline::before {
     content: ''; position: absolute; left: 18px; top: 0; bottom: 0;
@@ -176,94 +111,75 @@
   .tl-dot {
     position: absolute; left: 10px; top: 8px;
     width: 18px; height: 18px; border-radius: 50%;
-    border: 3px solid var(--primary-light);
-    background: var(--card);
+    border: 3px solid var(--primary-light); background: var(--card);
   }
-  .tl-item:nth-child(1) .tl-dot { border-color: var(--tag-theory); }
-  .tl-item:nth-child(2) .tl-dot,
-  .tl-item:nth-child(3) .tl-dot,
-  .tl-item:nth-child(4) .tl-dot,
-  .tl-item:nth-child(5) .tl-dot,
-  .tl-item:nth-child(6) .tl-dot { border-color: var(--tag-clinical); }
-  .tl-item:nth-child(7) .tl-dot,
-  .tl-item:nth-child(8) .tl-dot,
-  .tl-item:nth-child(9) .tl-dot { border-color: var(--tag-nursing); }
-  .tl-item:nth-child(10) .tl-dot { border-color: var(--tag-clinical); }
-  .tl-item:nth-child(11) .tl-dot,
-  .tl-item:nth-child(12) .tl-dot,
-  .tl-item:nth-child(13) .tl-dot,
-  .tl-item:nth-child(14) .tl-dot { border-color: var(--tag-management); }
   .tl-date { font-size: .8rem; color: var(--text-light); }
   .tl-title { font-weight: 600; }
   .tl-desc { font-size: .85rem; color: var(--text-light); }
-
-  /* ── DIAGRAM BOX ── */
   .diagram {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 24px;
-    margin: 16px 0;
-    text-align: center;
-    font-size: .88rem;
-    line-height: 2;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 24px; margin: 16px 0;
+    text-align: center; font-size: .88rem; line-height: 2;
   }
   .diagram .box {
-    display: inline-block;
-    background: var(--primary);
-    color: #fff;
-    padding: 8px 20px;
-    border-radius: 6px;
-    margin: 4px;
-    font-weight: 600;
+    display: inline-block; background: var(--primary); color: #fff;
+    padding: 8px 20px; border-radius: 6px; margin: 4px; font-weight: 600;
   }
   .diagram .box-sm {
-    display: inline-block;
-    background: var(--primary-light);
-    color: #fff;
-    padding: 4px 14px;
-    border-radius: 4px;
-    margin: 3px;
-    font-size: .8rem;
+    display: inline-block; background: var(--primary-light); color: #fff;
+    padding: 4px 14px; border-radius: 4px; margin: 3px; font-size: .8rem;
   }
   .diagram .arrow { color: var(--text-light); margin: 0 6px; }
-  .diagram .group-label {
-    display: block;
-    margin-top: 12px;
-    font-weight: 600;
-    color: var(--primary);
+  .diagram .group-label { display: block; margin-top: 12px; font-weight: 600; color: var(--primary); }
+  .case-box {
+    background: #f0f7ff; border: 1px solid #cce5ff;
+    border-radius: 8px; padding: 16px 20px; margin: 16px 0;
   }
-
-  /* ── FOOTER ── */
-  footer {
-    text-align: center;
-    padding: 32px 20px;
-    color: var(--text-light);
-    font-size: .8rem;
+  .case-box h4 { color: var(--tag-clinical); margin-top: 0; }
+  .case-box p, .case-box li { font-size: .88rem; }
+  .method-step {
+    counter-increment: step; padding-left: 36px; position: relative; margin-bottom: 12px;
   }
-
-  /* ── RESPONSIVE ── */
+  .method-step::before {
+    content: counter(step); position: absolute; left: 0; top: 0;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--primary-light); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: .8rem; font-weight: 700;
+  }
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li { counter-increment: step; padding-left: 36px; position: relative; margin-bottom: 12px; list-style: none; }
+  .steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 2px;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--primary-light); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: .8rem; font-weight: 700;
+  }
+  .highlight { background: #fff3cd; padding: 1px 4px; border-radius: 3px; }
+  .data-point { font-weight: 600; color: var(--accent); }
+  footer { text-align: center; padding: 32px 20px; color: var(--text-light); font-size: .8rem; }
   @media (max-width: 640px) {
     .hero h1 { font-size: 1.5rem; }
-    .nav a { padding: 10px 8px; font-size: .78rem; }
+    .nav a { padding: 10px 6px; font-size: .75rem; }
     .card-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
 
-<!-- ═══════════ HERO ═══════════ -->
 <div class="hero">
   <h1>张中南教授 · 人本位医疗培训体系</h1>
-  <p class="subtitle">2025年12月 · 18个培训日 · 200+段教学视频 · 完整总结</p>
+  <p class="subtitle">2025年12月 · 18个培训日 · 200+段教学视频 · 完整详细版</p>
   <p class="meta">博润医疗集团 · 从理论到实践的完整管理体系</p>
 </div>
 
-<!-- ═══════════ NAV ═══════════ -->
 <nav class="nav" id="topNav">
   <a href="#overview">总览</a>
   <a href="#theory">理论基石</a>
-  <a href="#clinical">临床接诊</a>
+  <a href="#communication">医患沟通</a>
+  <a href="#treatment">治疗全流程</a>
+  <a href="#environment">环境与安全</a>
   <a href="#assistant">医助培训</a>
   <a href="#nursing">护理体系</a>
   <a href="#trigger">诱因管理</a>
@@ -276,31 +192,31 @@
 
 <div class="container">
 
-<!-- ═══════════ 1. 总览 ═══════════ -->
+<!-- ═══ 1. 总览 ═══ -->
 <section id="overview">
   <h2>一、培训体系总览</h2>
-  <p>2025年12月，张中南教授在博润医疗集团开展了为期一个月的系统性人本位医疗培训。整个培训体系分为四大板块：</p>
+  <p>2025年12月，张中南教授在博润医疗集团开展了为期一个月的系统性人本位医疗培训。整个培训体系分为四大板块：理论基石、临床实践、护理体系、管理运营。</p>
 
   <div class="card-grid" style="margin-top:20px">
     <div class="card">
       <span class="tag tag-theory">理论</span>
       <h4 style="margin-top:8px">理论基石</h4>
-      <p>医疗的四大特性、诊断四要素、好医生标准——构建完整的理论体系</p>
+      <p>医疗的四大特性（感受性、双向性、局促性、多变性）<br>诊断四要素（真实、全面、及时、量化）<br>好医生标准（专业+负责+一视同仁）</p>
     </div>
     <div class="card">
       <span class="tag tag-clinical">临床</span>
       <h4 style="margin-top:8px">临床实践</h4>
-      <p>医生8个问题、医患沟通、医助转型、治疗全流程——从接诊到离院全链路</p>
+      <p>医生8个问题沟通框架<br>接诊全流程逐段复盘<br>医助前场主力转型<br>治疗全链路精准定位</p>
     </div>
     <div class="card">
       <span class="tag tag-nursing">护理</span>
       <h4 style="margin-top:8px">护理体系</h4>
-      <p>免疫机制、操作SOP、观察评估、早期康复——护士从执行者到专业判断者</p>
+      <p>VD3/T细胞免疫机制<br>操作SOP（熏蒸/光疗/卡扣）<br>观察评估早期康复<br>从打针发药到专业判断者</p>
     </div>
     <div class="card">
       <span class="tag tag-management">管理</span>
       <h4 style="margin-top:8px">管理运营</h4>
-      <p>诱因管理、设备采购、市场营销、岗位职责、科学管理——构建管理闭环</p>
+      <p>诱因管理（睡眠/暴晒/肥胖）<br>设备采购科学决策<br>短视频营销全链路<br>五大管理维度+闭环</p>
     </div>
   </div>
 
@@ -320,537 +236,1639 @@
     <div style="font-weight:600;color:var(--primary)">患者康复 + 医院发展 = 双赢</div>
   </div>
 
-  <h3>核心命题</h3>
   <div class="quote">
-    医学是科学，医疗是实践。科学的有限性（人类仅明确30%疾病的病因机制）决定了医疗不能靠"拍脑袋"——必须靠证据、靠规范、靠对患者个体的深入理解。
+    医学是科学，医疗是实践。科学的有限性（人类仅明确<span class="highlight">30%</span>疾病的病因机制）决定了医疗不能靠"拍脑袋"——必须靠证据、靠规范、靠对患者个体的深入理解。
+  </div>
+
+  <h3>本月培训时间线概览</h3>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;font-size:.82rem">
+    <div style="background:var(--tag-theory);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.06 设备选型</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.08 接诊复盘</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.09 环境安全</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.11 治疗流程</div>
+    <div style="background:var(--tag-management);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.13 管理专题</div>
+    <div style="background:var(--tag-management);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.15 培训专题</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.16 医生8问</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.18 医助培训</div>
+    <div style="background:var(--tag-nursing);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.19 护理基础</div>
+    <div style="background:var(--tag-clinical);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.20 诱因管理</div>
+    <div style="background:var(--tag-management);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.22 设备采购</div>
+    <div style="background:var(--tag-marketing);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.23 市场营销</div>
+    <div style="background:var(--tag-theory);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.24 理论体系</div>
+    <div style="background:var(--tag-nursing);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.26 护理专题</div>
+    <div style="background:var(--tag-nursing);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.27 案例实战</div>
+    <div style="background:var(--tag-management);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.29 岗位职责</div>
+    <div style="background:var(--tag-management);color:#fff;padding:6px 10px;border-radius:4px;text-align:center">12.30 管理收官</div>
   </div>
 </section>
 
-<!-- ═══════════ 2. 理论基石 ═══════════ -->
+<!-- ═══ 2. 理论基石 ═══ -->
 <section id="theory">
-  <h2>二、理论基石：人本位医疗理论体系</h2>
-  <p class="tag tag-theory" style="font-size:.85rem;padding:4px 14px">12.24 · 25段视频</p>
+  <h2>二、理论基石：人本位医疗完整理论体系</h2>
+  <p><span class="tag tag-theory">12.24</span> 25段视频 · 系统理论培训</p>
+
+  <p>本期是12月唯一一次纯理论培训。教授首次系统地从理论高度讲解人本位医疗的完整体系：</p>
+  <div class="quote">
+    今天我要讲的，就是我过去两年在博润集团做的，一直都是——但是就是没有系统地讲过。从来都没有从理论的角度来跟大家讲过。
+  </div>
 
   <h3>1. 医疗的三种形态</h3>
   <table>
-    <tr><th>模式</th><th>核心</th><th>结果</th></tr>
-    <tr><td><strong>病本位医疗</strong></td><td>以疾病为中心</td><td>只看病不看人，治好了病但忽略了患者的整体体验</td></tr>
-    <tr><td><strong>利本位医疗</strong></td><td>以利润为中心</td><td>不可持续——失去患者信任最终也失去利润</td></tr>
-    <tr><td><strong>人本位医疗</strong></td><td>以患者为中心</td><td>患者康复 + 医院发展 = 双赢</td></tr>
+    <tr><th>模式</th><th>核心</th><th>特征</th><th>结果</th></tr>
+    <tr><td><strong>病本位医疗</strong></td><td>以疾病为中心</td><td>只看病不看人</td><td>治好了病但忽略患者的整体体验</td></tr>
+    <tr><td><strong>利本位医疗</strong></td><td>以利润为中心</td><td>医院/医生利益优先</td><td>不可持续——失去患者信任最终也失去利润</td></tr>
+    <tr><td><strong>人本位医疗</strong></td><td>以患者为中心</td><td>关注生理+心理+社会三维度</td><td>患者康复 + 医院发展 = 双赢</td></tr>
   </table>
-
-  <h3>2. 医疗的四大特性</h3>
-  <table>
-    <tr><th>特性</th><th>核心观点</th><th>实践含义</th></tr>
-    <tr>
-      <td><strong>病人的感受性</strong></td>
-      <td>患者对"技术好坏"的判断是主观的——感受决定评价</td>
-      <td>不能只埋头治病，必须关注患者的感受和体验</td>
-    </tr>
-    <tr>
-      <td><strong>治疗的双向性</strong></td>
-      <td>任何治疗都有两面性——既有疗效也有副作用</td>
-      <td>医生的责任是权衡利弊，选择最适合的方案</td>
-    </tr>
-    <tr>
-      <td><strong>经验的局促性</strong></td>
-      <td>人类仅明确30%疾病的病因机制，70%并不完全清楚</td>
-      <td>不能靠感觉和概率做决策——必须靠证据和个体化评估</td>
-    </tr>
-    <tr>
-      <td><strong>疾病的多变性</strong></td>
-      <td>疾病不是静止的，是动态变化的</td>
-      <td>治疗方案必须根据病情变化动态调整</td>
-    </tr>
-  </table>
-
   <div class="quote">
-    人类目前已知的疾病中，明确知道发病原因、发病机制和有效治疗的，只有30%。
+    人本位的医疗不是空中的楼阁。我们用人本位来替代现行的——医院的生存和发展离不开它。
   </div>
 
-  <h3>3. 诊断四要素</h3>
-  <p>诊断的核心是证据。证据必须满足：</p>
-  <ul>
-    <li><strong>真实</strong> —— 不依赖猜测和感觉</li>
-    <li><strong>全面</strong> —— 病史、体征、检查缺一不可</li>
-    <li><strong>及时</strong> —— 错过时间窗口，证据就失去价值</li>
-    <li><strong>量化</strong> —— "疼"和"VAS评分7分"不是一个层级</li>
-    <li><strong>动态</strong> —— 诊断不是一次性的，病情在变就要更新</li>
-  </ul>
+  <h3>2. 医疗的四大特性</h3>
 
-  <h3>4. 好医生的标准</h3>
+  <h4>特性一：病人的感受性</h4>
+  <p>患者在评价医疗质量时，"技术"不是唯一标准，<strong>感受起着决定性作用</strong>。</p>
   <ul>
-    <li><strong>专业能力</strong> —— 学历+经验，但这是基础不够</li>
-    <li><strong>认真负责</strong> —— 对患者用心，不敷衍</li>
-    <li><strong>一视同仁</strong> —— 不看人下菜碟。贫富贵贱，用的心和药一样</li>
+    <li>患者口头上说"技术最重要"，但对"好技术"的判断本质上是主观的</li>
+    <li>同一医生做同样的手术，不同患者的评价天差地别</li>
+    <li>沟通态度、被尊重感、疼痛管理直接决定患者对"技术好坏"的判断</li>
   </ul>
   <div class="quote">
-    我开掉过两个上海名校的博士生——有学历有资历，但缺少最关键的一条：对病人的认真负责。
+    你说技术第一位，但你怎么判断技术？我们科室有的医生做手术我一看——将来我得这个病，我选他做。有的医生同样是主任医师——我说我将来要有病，我无论如何也不让你做。这就是我判断技术，但你们能判断吗？
+  </div>
+
+  <h4>特性二：治疗的双向性</h4>
+  <p>任何治疗都有两面性——既有治疗作用，也有副作用/伤害。没有"只有好处没有坏处"的治疗方案。</p>
+  <ul>
+    <li>医生的责任不是"只用好药"，而是<strong>权衡利弊</strong>，选择最适合当前患者的方案</li>
+    <li>治疗方案必须个体化</li>
+  </ul>
+
+  <h4>特性三：经验的局促性</h4>
+  <p>人类的医学知识是有限的，任何医生的个人经验都是局促的。</p>
+  <div class="quote">
+    人类目前已知的疾病中，我们<span class="highlight">明确知道发病原因、发病机制和有效治疗的，只有30%</span>。剩下70%的疾病，我们并不完全清楚。
+  </div>
+  <p><strong>举例说明：</strong></p>
+  <ul>
+    <li><strong>白癜风：</strong> 查病因——"自身免疫疾患"，但为什么会发生自身免疫？<strong>不清楚</strong></li>
+    <li><strong>脚气（足癣）：</strong> 虽然知道是真菌感染，但为什么有些人感染了不发病？个体差异巨大</li>
+    <li><strong>过敏测试（点刺试验）：</strong> 95%的人阳性，但你就是那5%——概率不能预测个体</li>
+  </ul>
+  <div class="quote">
+    你不能靠一个大概率来决定你眼前这个病人。你要去查他、去评估他。
+  </div>
+
+  <h4>特性四：疾病的多变性</h4>
+  <p>疾病不是静止的，是动态变化的。同一疾病在不同患者身上表现完全不同，同一患者在同一疾病的不同阶段表现也不同。治疗方案必须动态调整。</p>
+
+  <h3>3. 诊断四要素（证据链）</h3>
+  <p>诊断是对患者病情的判断，判断的核心是<strong>证据</strong>。</p>
+  <table>
+    <tr><th>要素</th><th>含义</th><th>说明</th></tr>
+    <tr><td><strong>真实</strong></td><td>证据必须真实可靠</td><td>不依赖猜测和感觉，要有客观依据</td></tr>
+    <tr><td><strong>全面</strong></td><td>不能遗漏关键信息</td><td>病史、体征、检查缺一不可</td></tr>
+    <tr><td><strong>及时</strong></td><td>在合适的时间获取证据</td><td>错过时间窗口，证据就失去了价值</td></tr>
+    <tr><td><strong>量化</strong></td><td>用数据说话</td><td>"疼"和"VAS评分7分"不是一个层级的信息</td></tr>
+    <tr><td><strong>动态</strong></td><td>诊断不是一次性的</td><td>今天的数据不等于明天的数据，要动态追踪</td></tr>
+  </table>
+
+  <h3>4. 好医生的标准</h3>
+  <div class="quote">
+    我开掉过两个人，都是上海名校的博士生。他们有资历有经验——但不是刚毕业的，全都有工作经历。但这两个都不具备下一条——<strong>对病人的认真负责</strong>。
+  </div>
+  <table>
+    <tr><th>特质</th><th>说明</th></tr>
+    <tr><td><strong>专业能力</strong></td><td>学历+经验，这是基础但不够</td></tr>
+    <tr><td><strong>认真负责</strong></td><td>对患者用心，不敷衍——这是最关键的一条</td></tr>
+    <tr><td><strong>关注患者</strong></td><td>不只看手术/治疗本身，更关注患者这个人</td></tr>
+    <tr><td><strong>一视同仁</strong></td><td>不看人下菜碟——无论贫富贵贱，用同样的心</td></tr>
+  </table>
+
+  <div class="case-box">
+    <h4>📌 "一视同仁"的商业价值——真实案例</h4>
+    <ul>
+      <li><strong>中国首富</strong>到教授处看病后开记者会：<em>"我在这用的药和治疗跟普通病人一模一样。"</em></li>
+      <li><strong>某部部长</strong>在报纸上看到报道后，特意匿名来体验——"想看看你是不是这种医生"</li>
+      <li><strong>两周内</strong>带来11位高质量患者，收入达<span class="data-point">110多万</span></li>
+    </ul>
+    <div class="quote" style="margin-top:8px">
+      一视同仁——你不要看人下菜碟。富人来了用好药，穷人来了用差药——这不是好医生。
+    </div>
   </div>
 
   <h3>5. 治疗三原则</h3>
   <ol>
-    <li>选择最佳的（不一定是最贵/最先进的）治疗方案</li>
-    <li>不该用的药不用——避免过度治疗</li>
-    <li>全力快速加速康复——缩短病程，减少痛苦</li>
+    <li><strong>选择最佳治疗方案</strong> —— 不一定是最贵或最先进的，而是最适合当前患者的</li>
+    <li><strong>不该用的药不用</strong> —— 避免过度治疗</li>
+    <li><strong>全力快速加速康复</strong> —— 缩短病程，减少痛苦</li>
   </ol>
+  <div class="quote">
+    病人不一样，我们治疗方案也应该是不一样的。人本位 = 个体化。
+  </div>
+
+  <h3>理论体系全景图</h3>
+  <div class="diagram">
+    <div class="box">人本位医疗</div>
+    <div style="margin:10px 0">
+      <div class="group-label">四大特性</div>
+      <span class="box-sm">感受性</span>
+      <span class="box-sm">双向性</span>
+      <span class="box-sm">局促性</span>
+      <span class="box-sm">多变性</span>
+    </div>
+    <div style="margin:10px 0">
+      <div class="group-label">诊断四要素</div>
+      <span class="box-sm">真实</span>
+      <span class="box-sm">全面</span>
+      <span class="box-sm">及时</span>
+      <span class="box-sm">量化</span>
+      <span class="box-sm">动态</span>
+    </div>
+    <div style="margin:10px 0">
+      <div class="group-label">治疗原则</div>
+      <span class="box-sm">最佳方案</span>
+      <span class="box-sm">不过度</span>
+      <span class="box-sm">加速康复</span>
+    </div>
+    <div style="margin:10px 0">
+      <div class="group-label">好医生</div>
+      <span class="box-sm">专业能力</span>
+      <span class="box-sm">认真负责</span>
+      <span class="box-sm">一视同仁</span>
+    </div>
+  </div>
 </section>
 
-<!-- ═══════════ 3. 临床接诊 ═══════════ -->
-<section id="clinical">
-  <h2>三、临床接诊与沟通体系</h2>
-  <p class="tag tag-clinical" style="font-size:.85rem;padding:4px 14px">12.08 · 12.09 · 12.11 · 12.16 · 12.18 · 共56段视频</p>
+<!-- ═══ 3. 医患沟通 ═══ -->
+<section id="communication">
+  <h2>三、医患沟通——医生8个问题与接诊复盘</h2>
+  <p><span class="tag tag-clinical">12.08</span> <span class="tag tag-clinical">12.16</span> 接诊复盘+随诊实战</p>
 
-  <h3>1. 医生"8个问题"沟通框架</h3>
-  <p>教授建立标准化的医患沟通框架，涵盖从接诊到离院的8个核心问题：</p>
-  <ol>
-    <li><strong>你得的是什么病？</strong> —— 明确诊断，用通俗语言解释</li>
-    <li><strong>这个病怎么得的？</strong> —— 诱因分析（睡眠、暴晒、情绪、肥胖、饮酒等）</li>
-    <li><strong>为什么要做这个检查？</strong> —— 每项检查的目的和价值</li>
-    <li><strong>为什么要用这个治疗？</strong> —— 治疗方案的选择依据</li>
-    <li><strong>治疗过程中要注意什么？</strong> —— 副作用、禁忌、配合事项</li>
-    <li><strong>治疗后能到什么效果？</strong> —— 合理预期管理</li>
-    <li><strong>大概需要多长时间、多少费用？</strong> —— 时间和经济成本透明</li>
-    <li><strong>回去以后要注意什么？</strong> —— 离院指导、诱因管理、复诊安排</li>
-  </ol>
+  <h3>1. 八大接诊问题——逐段复盘</h3>
+  <p>教授回放实际接诊录像，逐段分析一个12岁口唇白癜风男孩的接诊过程，发现的核心问题：</p>
 
-  <h3>2. 诱因追问技巧</h3>
-  <div class="quote">
-    我来跟你说都有哪些会导致它复发——我说这些，你觉得哪一个你有，你就告诉我。
-  </div>
-  <p>逐一列举：外伤、肥胖、睡眠、心情、喝酒/抽烟——让患者自己说，医生引导。</p>
-
-  <h3>3. 接诊全流程标准化</h3>
   <table>
-    <tr><th>环节</th><th>关键要求</th></tr>
-    <tr><td>检查资料准备</td><td>治疗前照片放左边、治疗后放右边，统一对比标准</td></tr>
-    <tr><td>诊断陈述</td><td>从照片/证据入手 → 指出病灶 → 讲病因 → 讲治疗方案</td></tr>
-    <tr><td>信任建立</td><td>态度决定一切——正视患者、目光交流、语言尊重</td></tr>
-    <tr><td>费用沟通</td><td>透明化，给出平均费用范围，解释费用构成</td></tr>
-    <tr><td>治疗后沟通</td><td>告知注意事项、副作用预期、复诊安排</td></tr>
+    <tr><th>问题</th><th>教授指出的具体问题</th><th>纠正方案</th></tr>
+    <tr><td><strong>接诊开场</strong></td><td>未准备对比照片，开场不够直观</td><td>治疗前照片放左边、治疗后放右边，统一对比标准</td></tr>
+    <tr><td><strong>语速控制</strong></td><td>太快，患者跟不上</td><td><strong>语速降四分之一</strong>——对着镜子练、录音自己听，标准：80岁老人也能听懂</td></tr>
+    <tr><td><strong>诊断陈述逻辑</strong></td><td>八步顺序不清晰</td><td>从照片/证据入手→指出病灶→讲病因→讲治疗方案→讲预后</td></tr>
+    <tr><td><strong>化验检查沟通</strong></td><td>未解释为什么要查VitD</td><td>每项检查都要讲清"为什么做"</td></tr>
+    <tr><td><strong>问诊误差</strong></td><td>患者说"睡眠还可以"就过去了</td><td>必须追问具体小时数（"一般睡几个小时？最近呢？"）</td></tr>
+    <tr><td><strong>治疗方案沟通</strong></td><td>中成药vs308选择未讲清</td><td>对比不同方案的利弊，让患者理解选择逻辑</td></tr>
+    <tr><td><strong>收费与价值传递</strong></td><td>只报了价格没讲清价值</td><td><strong>"有效再贵不叫过度"</strong>——先讲价值再讲价格</td></tr>
+    <tr><td><strong>治疗护士沟通</strong></td><td>治疗前未充分告知</td><td>替换专业术语，先闭眼再涂药；水泡风险告知"十个里有一个"</td></tr>
   </table>
 
-  <h3>4. 沟通的核心原则</h3>
   <div class="quote">
-    语言内容占沟通效果的30%，肢体语言和表情占了70%。你斜着眼跟病人说话，人家能觉得你尊重他吗？
+    收费人员必须懂治疗——你连治疗是什么都说不清楚，患者凭什么相信你？
+  </div>
+
+  <h3>2. 医生"8个问题"沟通框架</h3>
+  <p>教授建立标准化的医患沟通8步框架：</p>
+  <ol class="steps">
+    <li><strong>你得的是什么病？</strong>——用通俗语言解释诊断，不用"银屑病"等术语<br>
+    <span style="font-size:.85rem;color:var(--text-light)">通俗话术：<em>"这是一个自身免疫性疾病——你自己的防卫系统把你的皮肤当成了敌人，加以攻击和破坏，导致了发炎。"</em></span></li>
+    <li><strong>这个病怎么得的？</strong>——诱因分析：逐一排查睡眠、暴晒、情绪、肥胖、饮酒等<br>
+    <span style="font-size:.85rem;color:var(--text-light)">话术：<em>"我来跟你说都有哪些会导致它复发——我说这些，你觉得哪一个你有，你就告诉我。"</em></span></li>
+    <li><strong>做什么检查？为什么做？</strong>——每项检查的目的和价值</li>
+    <li><strong>做什么治疗？为什么做？</strong>——治疗方案的选择依据</li>
+    <li><strong>治疗后什么结果？</strong>——合理预期管理</li>
+    <li><strong>治疗的好处是什么？</strong>——获益说明</li>
+    <li><strong>治疗的坏处/风险是什么？</strong>——副作用、禁忌、并发症——坦诚沟通</li>
+    <li><strong>既然有风险为什么还要做？</strong>——两害取其轻，利弊权衡</li>
+  </ol>
+  <div class="quote">
+    医患沟通的目标——不是医生跟病人讲了这8个问题，而是<strong>病人能够自己准确回答</strong>。
+  </div>
+  <p><strong>考核方式：</strong>直接问病人能否答上来。答不上来→医生扣分。医生可能确实讲了，但病人没听懂——那不行。我们要求的是<strong>让病人听懂</strong>，不是讲过。</p>
+
+  <h3>3. 诱因追问——教授现场演示</h3>
+  <div class="case-box">
+    <h4>📌 案例：喝酒诱发银屑病</h4>
+    <ul>
+      <li>患者每天喝七八两酒，一喝酒就全身发作——"这是中毒性的"</li>
+      <li>不解决诱因→治疗效果不好→患者不会认为是喝酒的问题，而是"你们水平不行"</li>
+    </ul>
+    <div class="quote" style="margin-top:8px">
+      你继续让他这么喝，效果能好吗？当治不好的时候，他不会认为是喝酒的问题——他会说你们水平不行，钱白花了。
+    </div>
+  </div>
+
+  <div class="case-box">
+    <h4>📌 案例：停药后复发——情感诱因</h4>
+    <ul>
+      <li>女性患者，银屑病，甲氨蝶呤治疗后好转</li>
+      <li>停药一个月后全身复发，从腿部迅速蔓延全身</li>
+      <li>教授追问发现：八九月份发生了重大生活变故——<strong>情感问题、生活压力</strong></li>
+      <li>追问逻辑：先情绪不好→加重了病情？还是先病情加重→导致情绪不好？<strong>必须把因果关系问清楚</strong></li>
+    </ul>
+    <div class="quote" style="margin-top:8px">
+      教科书上说这是诱因之一，但在病人身上，你必须找到证据证明它确实是。
+    </div>
+  </div>
+
+  <h3>4. 收费沟通的"道"</h3>
+  <div class="quote">
+    君子爱财取之有道——这个道在哪里？就在你给他讲明白，你有效果，你有大样本支撑，你不是过度医疗。
+  </div>
+  <p><strong>每个交费项目都要交代清楚：</strong></p>
+  <ul>
+    <li>伍德灯、微循环、皮肤镜、抽血——为什么要做</li>
+    <li>308、311、火疗——为什么是这个治疗</li>
+    <li>费用多少、疗程多长——透明化</li>
+  </ul>
+
+  <h3>5. 沟通核心原则</h3>
+  <div class="quote">
+    语言内容只占沟通效果的30%，肢体语言和表情占了70%。你斜着眼跟病人说话，人家能觉得你尊重他吗？
   </div>
   <ul>
-    <li><strong>该说的一个字不能少，没必要说的一个字都别多</strong></li>
-    <li>不要问"你明白了吗"——患者大概率会说"明白了"。要看他的眼神</li>
-    <li>沟通的效果以"患者能否准确复述"为衡量标准——不是"医生讲了多少"</li>
+    <li><strong>面对病人说话，眼睛正视</strong>——这是最基本的尊重</li>
+    <li>不要问"你明白了吗？"——患者大概率会说"明白了"</li>
+    <li><strong>看患者的眼神</strong>——疑惑、回避的眼神说明没听明白</li>
+    <li>不要一上来就推销，要先建立信任</li>
+    <li><strong>"一句话说错，后一万句"</strong>——术前该说的一句都说到，而且要实事求是。等到出了问题再解释，没用了</li>
+  </ul>
+
+  <div class="case-box">
+    <h4>📌 患者群体特点</h4>
+    <ul>
+      <li>以中下阶层为主，价格敏感</li>
+      <li>有钱人关注治疗安全，普通患者关注价格</li>
+      <li>每个交钱项目都要交代清楚</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══ 4. 治疗全流程 ═══ -->
+<section id="treatment">
+  <h2>四、治疗全流程标准化</h2>
+  <p><span class="tag tag-clinical">12.11</span> 23段视频 · 4.5小时 · 最实操的一期</p>
+
+  <p>教授系统梳理从伍德灯检查到离院谈话的全链路，明确每个环节谁讲什么、怎么讲——"精准定位"每个沟通节点。</p>
+
+  <h3>1. 各环节"精准定位"</h3>
+  <table>
+    <tr><th>环节</th><th>谁讲</th><th>讲什么</th><th>不讲什么</th></tr>
+    <tr><td><strong>诊室（交费前）</strong></td><td>医生/医助</td><td>伍德灯是什么检查、为什么做、费用</td><td>具体操作细节（患者还没到那一步）</td></tr>
+    <tr><td><strong>收费处</strong></td><td>收费人员</td><td>费用标准、医保报销、支付方式</td><td>治疗原理（已在诊室讲过）</td></tr>
+    <tr><td><strong>伍德灯室</strong></td><td>医助</td><td>这里就是检查的地方、请坐、开始</td><td>不要重复诊室讲过的（"你已经讲过了"）</td></tr>
+    <tr><td><strong>治疗室</strong></td><td>护士</td><td>做什么治疗、怎么操作、疼不疼、注意什么</td><td>费用问题（已经在收费处处理）</td></tr>
+  </table>
+
+  <div class="quote">
+    诊室讲"是什么检查"，治疗室讲"怎么做疼不疼"，缴费讲"值不值"——各司其职，不要串场。
+  </div>
+
+  <h3>2. 伍德灯检查话术</h3>
+  <p><strong>核心：</strong>不要先讲钱，先讲"为什么要做"。</p>
+  <div class="quote">
+    一会儿要给你做一个检查，用一个紫色的光来照你的病变部位。这个光的好处是：你现在在自然光下看到的只是一部分，用紫光去照就能看到你肉眼看不到的病变。这样我们就能准确知道病变的位置和范围，对你下一步的治疗，它是依据。<strong>你看这张照片</strong>——自然光下和紫光下，你看这一块，在自然光下看不到吧，紫光下看出来了。
+  </div>
+  <p><strong>准备工具：</strong>两张照片——自然光下 vs 伍德灯下，同一部位，对比明显。全身各部位都要准备。</p>
+  <p><strong>选择照片原则：</strong>同部位（头部→头部、面部→面部），对比要明显，让病人一眼看出差别。</p>
+  <ul>
+    <li>不要说"光斑"——病人听不懂，"皮损"或更通俗的表达</li>
+    <li>不要说"我给你看个照片"——直接展示，行为本身就在沟通</li>
+    <li>用"好吗"结尾——"我来给你看一下好吗？""我把灯关上好吗？"</li>
+  </ul>
+
+  <h3>3. 医助授权原则</h3>
+  <p><strong>核心逻辑：</strong>80%检查项目相同→由医助开单，医生只需确认。</p>
+  <div class="quote">
+    病人光看医生就要看三次到四次。公立医院最多两次。你说我们是靠服务跟公立医院竞争的——光这流程就没法跟人家比。
+  </div>
+  <p><strong>新流程目标：</strong>病人只"看"一次医生。医助完成检查沟通→医生确认方案→医助解释执行。</p>
+
+  <h3>4. 光斑收费争议</h3>
+  <p><strong>问题：</strong>按光斑数量收费是否合理？患者质疑"为什么多收费"。</p>
+  <p><strong>教授的解决方案：</strong></p>
+  <ul>
+    <li><strong>正面解释：</strong>"不同部位的光斑大小不一样，但我们按数量收，不按大小收"</li>
+    <li><strong>加上：</strong>"目前技术局限"——坦诚说明</li>
+    <li><strong>加上：</strong>诚意——让患者感受到你的真诚</li>
+    <li><strong>公平性的核心：</strong>"按数量收，我们少收了还是多收了？"——讲明规则对所有人一致</li>
+  </ul>
+
+  <h3>5. 身体语言的重要性</h3>
+  <ul>
+    <li><strong>坐下来同一高度</strong>——不要站着俯视患者</li>
+    <li><strong>微微前倾</strong>——表示关注和倾听</li>
+    <li>正面沟通、目光交流</li>
+  </ul>
+
+  <h3>6. 检查必要性的判断标准</h3>
+  <div class="quote">
+    每一项检查都要问：对诊断有没有帮助？肉眼能看的不绕弯子。
+  </div>
+
+  <h3>7. 火疗的通俗解释</h3>
+  <ul>
+    <li>用"湿热vs干热"的比喻讲清</li>
+    <li>效果数据：瘙痒控制提高<span class="data-point">40%</span></li>
+    <li>三句话说清楚："第一打开毛孔，第二软化硬皮，第三让后面的光更好穿透"</li>
   </ul>
 </section>
 
-<!-- ═══════════ 4. 医助培训 ═══════════ -->
+<!-- ═══ 5. 环境与安全 ═══ -->
+<section id="environment">
+  <h2>五、医院环境设计与安全保障</h2>
+  <p><span class="tag tag-clinical">12.09</span> 环境·沟通·安全·流程综合复盘</p>
+
+  <h3>1. 医院环境设计</h3>
+  <table>
+    <tr><th>维度</th><th>现有问题</th><th>改进建议</th></tr>
+    <tr><td><strong>颜色</strong></td><td>白色增加紧张感</td><td>推荐淡蓝、米黄等温暖色调</td></tr>
+    <tr><td><strong>五感</strong></td><td>气味、光线、声音未统一设计</td><td>营造安抚感的环境氛围</td></tr>
+    <tr><td><strong>温湿度</strong></td><td>走廊湿度&gt;60%不利伤口愈合</td><td>严格控制温湿度范围</td></tr>
+    <tr><td><strong>清洁</strong></td><td>部分区域有异味和水渍</td><td>异味水渍零容忍标准</td></tr>
+  </table>
+
+  <h3>2. 火疗安全——多层防护体系</h3>
+  <p>教授评价这是培训中"最紧张的部分"——火疗安全不能只依赖人的注意力，必须有<strong>物理防呆设计</strong>。</p>
+  <ol class="steps">
+    <li><strong>源头确认</strong> — 毛巾湿润程度有标准</li>
+    <li><strong>喷雾式喷头</strong> — 备用水源，随时可用</li>
+    <li><strong>防火罩</strong> — 隔离火焰与易燃物</li>
+    <li><strong>小范围酒精</strong> — 严格控制燃料用量</li>
+    <li><strong>头部盖住保护</strong> — 防溅射</li>
+    <li><strong>备用湿毛巾</strong> — 应急扑灭</li>
+  </ol>
+  <div class="quote">
+    火上来不光引起火灾，还会烧伤病人皮肤。这个问题怎么保证不发生？——<strong>靠系统，不靠人。</strong>
+  </div>
+  <p><strong>硬件安全设计原则：</strong></p>
+  <ul>
+    <li>水面积 <strong>&gt;</strong> 火面积</li>
+    <li>床巾控制火苗范围不超过床面积</li>
+    <li>水浸毛巾覆盖点火区域</li>
+    <li>不能只依赖人的注意力 → 要有物理防呆设计</li>
+  </ul>
+
+  <h3>3. US/台湾诊所模式借鉴</h3>
+  <p>教授介绍先进诊所运营模式：</p>
+  <ul>
+    <li><strong>1个医生 + 4-5间诊室 + 护士团队</strong></li>
+    <li>医生在各诊室之间轮转</li>
+    <li><strong>患者固定在一间诊室</strong>——不用来回移动</li>
+    <li>效率大幅提升，患者体验更好</li>
+  </ul>
+
+  <h3>4. 风险沟通——两害取其轻</h3>
+  <div class="quote">
+    过敏休克——"五分钟内用药就是好人一个"。两害取其轻。
+  </div>
+  <p>教授强调风险沟通的公式：</p>
+  <ul>
+    <li><strong>坦诚告知：</strong>所有治疗都有副作用</li>
+    <li><strong>讲清概率：</strong>具体数据而非模糊说法</li>
+    <li><strong>讲清应对：</strong>出了问题我们怎么处理</li>
+    <li><strong>利弊比较：</strong>治疗获益 vs 风险</li>
+  </ul>
+
+  <h3>5. "零激素治疗"宣传争议</h3>
+  <div class="quote">
+    不能靠概念证明自己——你以为"零激素"是卖点，但患者更关心的是效果。
+  </div>
+
+  <h3>6. 知情同意不是免责</h3>
+  <p>知情同意的真正目的不是"让医院免责"，而是<strong>协同安全</strong>——患者知道了风险，才能配合医生一起防范风险。</p>
+</section>
+
+<!-- ═══ 6. 医助培训 ═══ -->
 <section id="assistant">
-  <h2>四、医助培训——前场主力转型</h2>
-  <p class="tag tag-clinical" style="font-size:.85rem;padding:4px 14px">12.18 · 18段视频</p>
+  <h2>六、医助培训——前场主力转型</h2>
+  <p><span class="tag tag-clinical">12.18</span> 18段视频 · 约230分钟</p>
 
-  <p>医助从"辅助角色"转型为"前场主力"，承担大量与患者直接沟通的工作：</p>
+  <p>核心命题：<strong>医生"放手"的前提是医助"上手"，而"上手"靠的是系统培训和模仿操练。</strong></p>
+
+  <h3>1. 流程改造——从"看三次医生"到"只看一次"</h3>
+  <p><strong>现状的恶性循环：</strong>不让医助做 → 医助不会做 → 更不放心让他做 → 更不让做</p>
+  <p><strong>打破方法：</strong>从培训开始 → 培训完了让做 → 在旁边教 → 按病例一个个教</p>
 
   <table>
-    <tr><th>场景</th><th>沟通要点</th></tr>
-    <tr><td>伍德灯检查</td><td>告知检查目的：白斑在普通光和伍德灯下看起来不一样；对比照片直观展示</td></tr>
-    <tr><td>微循环检查</td><td>解释为什么要看微循环——免疫细胞通过微循环到达皮肤</td></tr>
-    <tr><td>化验检查</td><td>解释每项化验的目的，与治疗方案的关联</td></tr>
-    <tr><td>收费沟通</td><td>解释费用构成，告知医保/自费部分，权衡利弊</td></tr>
-    <tr><td>离院谈话</td><td>用药指导、诱因管理、复诊安排、异常情况处理</td></tr>
-  </table>
-
-  <div class="quote">
-    医助不是"帮忙的"，是患者接触的第一道关口——你的专业性决定了患者对医院的第一印象。
-  </div>
-</section>
-
-<!-- ═══════════ 5. 护理体系 ═══════════ -->
-<section id="nursing">
-  <h2>五、护理培训体系</h2>
-  <p class="tag tag-nursing" style="font-size:.85rem;padding:4px 14px">12.19 · 12.26 · 12.27 · 共49段视频</p>
-
-  <h3>1. 护理的起源与使命</h3>
-  <p>以南丁格尔的故事为引：克里米亚战场上，死亡率从44%降至2%——一个医生都没有，靠的是护理的观察、卫生和早期发现。</p>
-  <div class="quote">
-    护士是病人的哨兵，是医生的情报人员。
-  </div>
-
-  <h3>2. 护士的四大角色</h3>
-  <table>
-    <tr><th>角色</th><th>职责</th><th>核心能力</th></tr>
-    <tr><td>观察者</td><td>发现病情变化</td><td>看表情、看体征、看数据——"只要病人露出痛苦表情，就是信号"</td></tr>
-    <tr><td>评估者</td><td>判断患者状态</td><td>平衡评估、活动能力评估——"不能靠大概率决定眼前这个病人"</td></tr>
-    <tr><td>执行者</td><td>操作治疗</td><td>308/311光疗、中药熏蒸、塌渍、滚针等标准化操作</td></tr>
-    <tr><td>教育者</td><td>教会患者自我管理</td><td>并发症识别、诱因管理、用药依从性</td></tr>
-  </table>
-
-  <h3>3. 免疫基础与通俗话术</h3>
-  <table>
-    <tr><th>概念</th><th>通俗比喻</th></tr>
-    <tr><td>T细胞攻击黑素细胞（白癜风）</td><td>保安系统出错 → 攻击工人 → 停工（变白）</td></tr>
-    <tr><td>T细胞攻击表皮细胞（银屑病）</td><td>表皮细胞增殖从28天缩短到3-4天 → 形成鳞屑</td></tr>
-    <tr><td>308光疗</td><td>精准打击，专治这一块（狙击枪）</td></tr>
-    <tr><td>311光疗</td><td>大面积覆盖，整体改善（地毯式轰炸）</td></tr>
-    <tr><td>塌渍（中药湿敷）</td><td>第一打开毛孔，第二软化硬皮，第三让后面的光更好穿透</td></tr>
-  </table>
-
-  <h3>4. 操作SOP</h3>
-  <ul>
-    <li><strong>中药熏蒸</strong>：核对身份→自我介绍→测血压（体位性低血压防范）→引导治疗→术后注意事项</li>
-    <li><strong>308光疗</strong>：核对患者→告知治疗项目→核对剂量（责任人：医护人员，不是患者）→操作→告知反应预期</li>
-    <li><strong>卡扣（光斑模具）</strong>：配合布条贴出皮损范围，注意多照部分可能正常皮肤发黑——第一次必须讲清楚</li>
-  </ul>
-
-  <h3>5. 早期康复——护理创造价值</h3>
-  <div class="quote">
-    董事长父亲，86岁，心衰加骨折，术后一天站起来，三天走路——因为早期下地才是科学的。
-  </div>
-  <p>传统"伤筋动骨一百天"是错误的。护士的评估和早期下地策略，可以大幅加快康复、预防并发症（肺栓塞"九死一生"）。</p>
-
-  <h3>6. 医疗不是服务</h3>
-  <div class="quote">
-    医疗真正的内涵不是服务，是专业。就连给患者洗头，都有专业标准和规范。
-  </div>
-  <p>护士不是"服务人员"——专业判断和操作能力才是护士的核心价值。心理护理也不是靠言语，而是靠专业的行动来建立患者的信任。</p>
-</section>
-
-<!-- ═══════════ 6. 诱因管理 ═══════════ -->
-<section id="trigger">
-  <h2>六、诱因管理</h2>
-  <p class="tag tag-clinical" style="font-size:.85rem;padding:4px 14px">12.20 · 14段视频</p>
-
-  <p>核心命题：<strong>医生能治的是病灶，但控制复发靠的是诱因管理。诱因管理必须靠患者自己——所以患者必须懂为什么。</strong></p>
-
-  <h3>1. 各病种主要诱因</h3>
-  <table>
-    <tr><th>银屑病</th><th>白癜风</th></tr>
+    <tr><th>旧流程</th><th>新流程</th></tr>
     <tr>
       <td>
-        <ol>
-          <li>感染（首位）</li>
-          <li>情绪/精神压力</li>
-          <li>睡眠障碍</li>
-          <li>肥胖（三高）</li>
-          <li>饮食/饮酒</li>
-          <li>治疗不充分</li>
-        </ol>
+        来院→<strong>医生</strong>→开检查→交费→检查→回<strong>医生</strong>→开治疗→交费→治疗→回<strong>医生</strong>→离院<br>
+        <span style="color:var(--accent)">患者看医生3-4次</span>
       </td>
       <td>
-        <ol>
-          <li>暴晒（约40%）</li>
-          <li>睡眠障碍</li>
-          <li>情绪压力</li>
-          <li>肥胖</li>
-        </ol>
+        来院→<strong>医助</strong>接诊(看病例/了解诱因)→医助带检查→医生确认方案→医助解释→交费→治疗→医助离院谈话<br>
+        <span style="color:var(--tag-nursing)">患者只看医生1次</span>
       </td>
     </tr>
   </table>
+  <div class="quote">
+    大量的工作都是医生在做，没有让医助去做。原因很简单——你不让他做，他永远都不会做。
+  </div>
 
-  <h3>2. 睡眠管理</h3>
-  <p><strong>数据支撑：</strong>2024年1890万人大数据调查——睡眠好的患者比睡眠不好的患者复发风险低50%。</p>
-  <p><strong>判断方法：</strong>自身对照——跟患者自己好的时候比，而不是拿"七八个小时"对标。</p>
-  <p><strong>干预方法：</strong>因人而异——有人听助眠音乐有效，有人听有声书有效，严重时短期用药。</p>
+  <h3>2. 伍德灯沟通完整话术</h3>
+  <p><strong>诊室（交费前）：</strong></p>
+  <div class="quote">
+    一会儿要给你做一个检查，用一个紫色的光来照你的病变部位。这个光的好处是：你现在在自然光下看到的只是一部分，用紫光去照就能看到你肉眼看不到的病变。这样我们就能准确知道病变的位置和范围，对你下一步的治疗，它是依据。你看这张照片——自然光下和紫光下，你看这一块，在自然光下看不到吧，紫光下看出来了。
+  </div>
+  <p><strong>伍德灯室（进入后）：</strong>（简短）</p>
+  <div class="quote">
+    这就是做这个检查的地方。先请坐。我们开始检查，有不舒服跟我说。
+  </div>
+  <p><strong>关键点：</strong></p>
+  <ul>
+    <li><strong>不要先说价格</strong>——先讲价值，再讲价格。病人问价再回答（伍德灯20块本身不贵）</li>
+    <li>用"好吗"结尾——"我来给你看一下好吗？"</li>
+  </ul>
+  <div class="quote">
+    模仿是最快的学习——一字不差地模仿。等你熟练了，才能用自己的语言。
+  </div>
+
+  <h3>3. 微循环检查沟通——三种方法</h3>
+  <table>
+    <tr><th>方法</th><th>说明</th><th>举例</th></tr>
+    <tr><td><strong>形象比喻</strong></td><td>用已知事物比喻未知概念</td><td>微循环比作"高速公路"/"大树的根系"</td></tr>
+    <tr><td><strong>图像对照</strong></td><td>正常vs病变的照片对比</td><td>伍德灯照下的前后对比</td></tr>
+    <tr><td><strong>数值对照</strong></td><td>检查结果的数值对比</td><td>正常值 vs 你的值</td></tr>
+  </table>
+
+  <h3>4. DeepSeek的正确用法</h3>
+  <p><strong>错误做法：</strong>只搜"微循环检查的作用"<br>
+  <strong>正确做法：</strong>加上病种——"微循环检查对银屑病的作用是什么"</p>
+  <p><strong>提问格式示例：</strong>"我是一名护士，如何通俗地给银屑病患者解释微循环检查"</p>
+  <div class="quote">
+    关键词不同，结果差异很大。如果你目的是大白话，那你就加'大白话'三个字。
+  </div>
+
+  <h3>5. 化验检查——通俗化策略</h3>
+  <ul>
+    <li><strong>不能逐项讲解</strong>——几十上百项讲不完，病人也记不住</li>
+    <li><strong>挑重要的一两项讲</strong></li>
+    <li><strong>C3/C4的通俗解释：</strong>
+      <div class="quote" style="margin:8px 0">
+        C3/C4是你的免疫部队里的弹药。如果数值明显降低，说明身体正在发生一场激烈的免疫战争，消耗了大量弹药。如果数值偏高，说明库存很多——战争还没正式开始，但身体已经在储备弹药了。所以高了说明有炎症信号，低了说明战争打得正激烈。
+      </div>
+    </li>
+  </ul>
+
+  <h3>6. 收费沟通——权衡利弊</h3>
+  <div class="quote">
+    贵要承认贵，但是要讲清楚为什么值这个价。
+  </div>
+
+  <h4>国产308 vs 进口308——完整对比</h4>
+  <table>
+    <tr><th>维度</th><th>进口308</th><th>国产308</th></tr>
+    <tr><td>见效时间</td><td>3次见效（3周）</td><td>10次见效（10周）</td></tr>
+    <tr><td>治疗周期</td><td>短（三周可看到效果）</td><td>长（两个半月）</td></tr>
+    <tr><td>单次费用</td><td>高</td><td>低</td></tr>
+    <tr><td><strong>总费用</strong></td><td><strong>总花费更低</strong></td><td><strong>总花费更高</strong></td></tr>
+    <tr><td>适用范围</td><td>面部更安全（反应较轻）</td><td>身体部位可用</td></tr>
+  </table>
+  <div class="quote">
+    该用进口的不用，反而用了国产的，一定不行。你必须跟病人讲清楚差别。大多数病人不是真的没钱——是有钱但不觉得值。
+  </div>
+
+  <h3>7. 全身检查与患者自尊</h3>
+  <p><strong>为什么要做全身检查：</strong></p>
+  <ul>
+    <li>患者来看某一部位→身体其他部位可能也有病变</li>
+    <li>自然光下看不到→伍德灯下能看到</li>
+    <li>漏了→治好了这里别的地方又复发→等于白治</li>
+  </ul>
+  <div class="quote">
+    不要说病人了，你让自己把衣服脱光了你什么感觉？你得让他明白——让他脱衣服是为了治病，不是别的。
+  </div>
+  <p><strong>操作要点：</strong></p>
+  <ul>
+    <li><strong>逐步暴露：</strong>先查一侧→记录→再查另一侧→再查后背</li>
+    <li>不要一次性让人全部脱光</li>
+    <li>"关注病人的自尊心，这本身就是人本位的体现"</li>
+  </ul>
+
+  <h3>8. 信息系统报修机制</h3>
+  <ol>
+    <li>发现系统问题→立刻报告信息部门</li>
+    <li>信息人员需在<span class="data-point">3分钟内</span>到达现场</li>
+    <li>未到达→扣分（自动扣）</li>
+    <li>是否给出解决方案？→未给出继续扣</li>
+    <li>最终是否解决？→未解决继续扣</li>
+  </ol>
+  <div class="quote">
+    你们不要怕得罪人。如果发现问题都忍着、不说，半年系统都成熟不了。
+  </div>
+
+  <h3>9. 医生讲原则，医助讲细节</h3>
+  <table>
+    <tr><th></th><th>医生职责</th><th>医助职责</th></tr>
+    <tr><td>诊断</td><td>制定治疗方案</td><td>检查沟通（伍德灯/微循环/化验）</td></tr>
+    <tr><td>解答</td><td>回答关键问题</td><td>治疗讲解（308/311/火疗/中药）</td></tr>
+    <tr><td>离院</td><td>离院谈话</td><td>收费沟通 + 治疗交接 + 随访答疑</td></tr>
+  </table>
+  <div class="quote">
+    什么时候你们能做到医生请你们去吃饭，那就说明你们做得成功了。
+  </div>
+</section>
+
+<!-- ═══ 7. 护理体系 ═══ -->
+<section id="nursing">
+  <h2>七、护理培训体系</h2>
+  <p><span class="tag tag-nursing">12.19</span> <span class="tag tag-nursing">12.26</span> <span class="tag tag-nursing">12.27</span> 共49段视频</p>
+
+  <h3>1. 护理的起源与使命——南丁格尔</h3>
+  <table>
+    <tr><th>时期</th><th>数据</th><th>说明</th></tr>
+    <tr><td>南丁格尔到达前</td><td>死亡率44%</td><td>战地医院条件恶劣</td></tr>
+    <tr><td>南丁格尔到达后</td><td>死亡率降至2%</td><td>一个医生都没有——靠的是观察、卫生、营养、心理支持、早期发现并发症</td></tr>
+  </table>
+  <div class="quote">
+    南丁格尔为什么被称为现代护理的奠基人？不是因为他做慈善，是因为他做的事——战场的伤员死亡率从44%降到2%。在战场上没有电，点的油灯，他就是靠着一线观察。
+  </div>
+
+  <h3>2. 护士的核心角色</h3>
+  <div class="quote">
+    护士是病人的哨兵，是医生的情报人员。
+  </div>
+  <ul>
+    <li>护士是24小时在患者身边的人</li>
+    <li>护士最早发现病情变化</li>
+    <li>护士为医生的判断提供第一手情报——任何仪器设备都无法替代</li>
+  </ul>
+
+  <div class="case-box">
+    <h4>📌 教授的亲身经历——观察的重要性</h4>
+    <div class="quote">
+      病人手术后，晚上我去病房看，灯光很暗。病人一动不动，家属说'挺好的，睡着了'。但我看他的眼神不对——口唇发紫，表情不对劲。一摸——脉没了。如果等家属发现，就晚了。
+    </div>
+  </div>
+
+  <h3>3. 护士的四大角色</h3>
+  <table>
+    <tr><th>角色</th><th>职责</th><th>核心能力</th><th>标准</th></tr>
+    <tr><td><strong>观察者</strong></td><td>发现病情变化</td><td>看表情、看体征、看数据</td><td>"只要患者露出痛苦表情，就是信号"</td></tr>
+    <tr><td><strong>评估者</strong></td><td>判断患者状态</td><td>平衡评估、活动能力评估</td><td>"不能靠大概率决定眼前这个病人"</td></tr>
+    <tr><td><strong>执行者</strong></td><td>操作治疗</td><td>308/311/熏蒸/塌渍/滚针</td><td>标准化操作，SOP执行</td></tr>
+    <tr><td><strong>教育者</strong></td><td>教会患者自我管理</td><td>并发症识别、诱因管理</td><td>患者是第一发现人</td></tr>
+  </table>
+
+  <h4>护理的三大使命</h4>
+  <ol>
+    <li><strong>掌握生命体征</strong> —— 第一时间发现异常</li>
+    <li><strong>促进功能恢复</strong> —— 帮助患者恢复自理能力</li>
+    <li><strong>预防并发症</strong> —— 减少继发伤害</li>
+  </ol>
+
+  <h3>4. VD3/T细胞与免疫机制</h3>
+  <p><strong>T细胞在白癜风和银屑病中的作用：</strong></p>
+  <table>
+    <tr><th>疾病</th><th>机制</th><th>通俗比喻</th></tr>
+    <tr><td>白癜风</td><td>T细胞攻击黑素细胞→黑素细胞被杀伤→无法产生黑色素→皮肤变白</td><td>保安系统出错→攻击工人→停工（变白）</td></tr>
+    <tr><td>银屑病</td><td>T细胞攻击表皮细胞→表皮细胞增殖加速（正常28天周期缩短到3-4天）→形成鳞屑、红斑</td><td>工厂生产线失控→产品堆积（鳞屑）</td></tr>
+  </table>
+
+  <h4>免疫系统"军队"比喻（统一话术）</h4>
+  <table>
+    <tr><th>免疫类型</th><th>比喻</th><th>作用</th></tr>
+    <tr><td>非特异性免疫</td><td>边防巡逻队</td><td>对所有入侵者无差别防御（皮肤屏障、黏膜等）</td></tr>
+    <tr><td>特异性免疫</td><td>特种部队</td><td>识别特定敌人后精准打击（T细胞/B细胞/抗体）</td></tr>
+  </table>
+  <p><strong>B细胞</strong> → 产生抗体（"无人机制导"）<br>
+  <strong>T细胞</strong> → 直接杀伤（"地面部队"）</p>
+
+  <h4>炎症的四/五征</h4>
+  <table>
+    <tr><th>征象</th><th>表现</th><th>说明</th></tr>
+    <tr><td>红</td><td>局部发红</td><td>血管扩张</td></tr>
+    <tr><td>肿</td><td>局部肿胀</td><td>组织液渗出</td></tr>
+    <tr><td>热</td><td>皮温升高</td><td>代谢增加</td></tr>
+    <tr><td>痛/痒</td><td>疼痛或瘙痒</td><td>银屑病以痒为主；表面完整时为痒，破损后转为痛</td></tr>
+    <tr><td>功能障碍</td><td>功能受损</td><td>影响睡眠等正常生活</td></tr>
+  </table>
+
+  <h3>5. 通俗话术——308 vs 311</h3>
+  <table>
+    <tr><th>项目</th><th>308</th><th>311</th></tr>
+    <tr><td>波长</td><td>308nm</td><td>311nm</td></tr>
+    <tr><td>特点</td><td>精准高能量</td><td>宽光谱大面积</td></tr>
+    <tr><td>适用</td><td>小面积、稳定期</td><td>大面积、泛发型</td></tr>
+    <tr><td>通俗比喻</td><td><strong>"精准打击，专治这一块"</strong>（狙击枪）</td><td><strong>"大面积覆盖，整体改善"</strong>（地毯式轰炸）</td></tr>
+  </table>
+  <div class="quote">
+    你已经把本职工作干得很好了，但问题是病人听不懂你在说什么。先一字不差地模仿，练熟了再发挥。
+  </div>
+
+  <h3>6. 中医治疗通俗话术</h3>
+  <p><strong>塌渍（中药湿敷）：</strong>三句话说清楚</p>
+  <div class="quote">
+    第一是打开毛孔，第二是软化这些硬皮，第三是让后面的光更好穿透进去。
+  </div>
+  <p><strong>滚针（微针）：</strong></p>
+  <ul>
+    <li>通过细小针头在皮肤上形成微通道</li>
+    <li>让药物能够"走进去"</li>
+    <li>刺激局部血液循环和修复机制</li>
+  </ul>
+
+  <h3>7. 操作SOP</h3>
+
+  <h4>中药熏蒸操作流程</h4>
+  <ol class="steps">
+    <li><strong>核对身份</strong> + 确认治疗项目 —— "请问您贵姓"比"你叫什么名字"更得体</li>
+    <li><strong>自我介绍</strong> —— "我是您今天的治疗护士"</li>
+    <li><strong>测量血压</strong> —— 为什么熏蒸前要测血压？患者来院后因走动、情绪波动可能导致血压变化；血压异常可能导致治疗取消或出现风险</li>
+    <li><strong>引导到治疗室</strong> —— 途中简单沟通，缓解紧张情绪</li>
+    <li><strong>告知脱衣后按呼叫铃</strong> —— 解决按钮硬件问题（若需长按才能响应→改为短按即可）</li>
+    <li><strong>熏蒸后注意事项</strong> —— 体位性低血压风险：高血压或老年患者熏蒸后出汗多→血容量下降→站立时可能出现头晕→先坐起适应，再缓慢站起</li>
+  </ol>
+
+  <h4>308光疗操作流程</h4>
+  <ol class="steps">
+    <li>引导患者到治疗室，自我介绍 + 告知要做308光疗</li>
+    <li>询问"308光疗您有什么问题吗？"（不是"有什么意见"）</li>
+    <li>让患者就座</li>
+    <li>开始前确认：<strong>核对治疗部位和剂量</strong>（剂量核对不能交给患者——这是医护人员的责任）</li>
+    <li>通俗讲解："308光疗就是让您这块银屑病消下去。一般做4到8次开始见效"</li>
+  </ol>
+
+  <h4>卡扣（光斑模具）操作</h4>
+  <ul>
+    <li>卡扣用来限制光照范围——圆形、方形、长方形等不同形状</li>
+    <li>有经验护士操作流程，即使等待时间长患者也满意</li>
+    <li>操作不熟练反复调整——影响患者体验</li>
+    <li>建议用布条贴出皮损范围，与卡扣配合使用</li>
+    <li>"多照出一丁点"可能导致正常皮肤发黑——<strong>第一次必须讲清楚</strong></li>
+  </ul>
+
+  <h4>光疗后副作用处理</h4>
+  <table>
+    <tr><th>反应</th><th>处理</th><th>说明</th></tr>
+    <tr><td>发红</td><td>正常反应</td><td>预期效果，说明有反应</td></tr>
+    <tr><td>水疱</td><td>黄豆大用无菌针头刺破</td><td>米粒大水疱自行吸收</td></tr>
+    <tr><td>疼痛</td><td>减少剂量或暂停</td><td>判断是否剂量过大</td></tr>
+  </table>
+  <p><strong>核心：</strong>副作用沟通要<strong>前置</strong>——在操作前就告知，不要在问题出现后才解释（容易被理解为推卸责任）。</p>
+
+  <h3>8. 护理中的非语言沟通</h3>
+  <p>从录像回放分析发现：护士与患者沟通时有<strong>1/3时间不正对患者</strong>。斜视、侧身说话会被患者解读为不尊重。</p>
+  <div class="quote">
+    语言内容只占沟通效果的30%，肢体语言和表情占了70%。从录像里看，你有1/3的时间跟患者沟通是侧身的。跟人说话要正对，眼睛正视。
+  </div>
+
+  <h3>9. 早期康复——护理创造价值</h3>
+  <div class="case-box">
+    <h4>📌 董事长父亲案例（86岁）”</h4>
+    <ul>
+      <li>86岁，髋部骨折，心脏有明显问题 + 大出血（失血1000+cc，输血800cc+400cc）</li>
+      <li><strong>术后一天站起来，三天走路</strong></li>
+      <li>为什么能这么快？护士的评估和早期下地策略</li>
+      <li>高龄卧床 → 肺栓塞风险极高（"九死一生"）</li>
+      <li>早期下地 → 防止并发症发生</li>
+    </ul>
+    <div class="quote" style="margin-top:8px">
+      你不能靠一个大概率就决定你眼前这个病人。你要去查他、去评估他。
+    </div>
+  </div>
+  <p><strong>早期下地的意义：</strong></p>
+  <ul>
+    <li>预防肺栓塞——高龄卧床患者第一大死因（"九死一生"）</li>
+    <li>加速康复——缩短住院时间</li>
+    <li>减少肌肉萎缩——保持肌肉力量和关节功能</li>
+    <li>改善心理状态——患者的信心和积极性</li>
+  </ul>
+  <p><strong>医院性延误：</strong>患者恢复慢的很大一部分原因是医院流程造成的延误（不敢让患者动、等待检查、流程繁琐），而非疾病本身。</p>
+
+  <h3>10. 心理护理——行动胜于言语</h3>
+  <p><strong>错误的做法：</strong>"你不要紧张""不要害怕""不要焦虑"</p>
+  <div class="quote">
+    你们觉得这是心理疏导吗？你要这么讲，人家心里面会想——你是在这说话不腰疼。
+  </div>
+  <p><strong>正确的做法：</strong></p>
+  <ul>
+    <li>心理护理不是靠"说"的，是靠<strong>行动</strong>做的</li>
+    <li>患者会根据你的一举一动产生联想</li>
+    <li>操作是否轻柔、是否专注、是否专业——这些比任何安慰的话都重要</li>
+    <li><strong>用专业的操作建立安全感和信任感</strong></li>
+  </ul>
+
+  <h3>11. 患者教育——并发症的早期发现</h3>
+  <p>任何外科手术100%会出现的并发症：</p>
+  <ul>
+    <li><strong>出血</strong> → 渗血量、颜色</li>
+    <li><strong>疼痛</strong> → 程度变化</li>
+    <li><strong>肿胀</strong> → 红、肿、热、痛、功能障碍</li>
+  </ul>
+  <div class="quote">
+    患者是最先知道的——只要伤口有疼痛加重、发热、红肿，要立即报告。
+  </div>
+
+  <h3>12. 医疗不是服务</h3>
+  <div class="quote">
+    我为什么一直反对把医疗称之为服务？医疗真正的内涵不是服务，是专业。CT、检验、手术技术、甚至给患者洗头——每一步都有专业标准和规范。
+  </div>
+  <ul>
+    <li>从产业分类上，医疗确实属于第三产业</li>
+    <li>但医疗的真正内涵是专业，不是服务</li>
+    <li>有科学依据、有操作规范、有判断标准</li>
+    <li>不能因为患者"不满意"就改变必要的医疗程序</li>
+    <li><strong>专业和温度可以并存</strong>——专业是基础，温度是加分项</li>
+  </ul>
+  <div class="quote">
+    你让空姐来跟我们讲服务——她能讲出这些吗？她讲不出来。我们的工作关系到病人的生命、生活质量、全家的幸福，怎么能是一般的服务？
+  </div>
+
+  <h3>13. 临床推理案例——术后恶心呕吐</h3>
+  <div class="case-box">
+    <h4>📌 案例复盘</h4>
+    <p><strong>场景：</strong>患者术后第三天出现严重恶心、呕吐。责任护士在查房时注意到患者表情痛苦，主动询问。</p>
+    <p><strong>推理过程：</strong></p>
+    <table>
+      <tr><th>可能原因</th><th>依据</th></tr>
+      <tr><td>药物副作用</td><td>患者正在用的某种药物有胃肠道反应</td></tr>
+      <tr><td>术后肠梗阻（麻醉引起）</td><td>术后肠道功能未恢复</td></tr>
+      <tr><td>其他原因</td><td>需进一步排除</td></tr>
+    </table>
+    <p><strong>培训要点：</strong></p>
+    <ul>
+      <li>护士不能只看操作，要看人——从患者的表情、状态中发现异常</li>
+      <li>主动询问比等待报告更有效——患者不一定主动说</li>
+      <li>建立临床推理思维——不只发现症状，还要分析原因</li>
+    </ul>
+  </div>
+
+  <h3>14. 团队协作 vs 个人英雄主义</h3>
+  <table>
+    <tr><th>方面</th><th>个人医生</th><th>团队协作</th></tr>
+    <tr><td>经验</td><td>个人经验有限</td><td>多人的经验叠加</td></tr>
+    <tr><td>判断</td><td>可能偏见/偏差</td><td>多角度交叉验证</td></tr>
+    <tr><td>发现错误</td><td>自己难发现</td><td>团队成员可互相提醒</td></tr>
+    <tr><td>持续改进</td><td>个人成长慢</td><td>集体成长快</td></tr>
+  </table>
+  <div class="quote">
+    医生个人的诊断、判断和治疗——经验受限，可能会发生错误。但团队的力量不一样——靠团队的智慧，即使发生变化也能及时发现和纠正。
+  </div>
+
+  <h3>15. 成本控制意识</h3>
+  <div class="quote">
+    你到自由市场去买袜子，一毛钱一双，你穿每个患者都给他穿上——用一毛钱不到的代价就能解决的问题，为什么要花更多的钱？
+  </div>
+  <p><strong>案例——病号服：</strong>并不是每个患者都需要全新的病号服，可以带自己的衣服，只要干净合适。节省下来的成本可以用在更需要的地方。</p>
+</section>
+
+<!-- ═══ 8. 诱因管理 ═══ -->
+<section id="trigger">
+  <h2>八、诱因管理</h2>
+  <p><span class="tag tag-clinical">12.20</span> 14段视频 · 约180分钟</p>
+
+  <p>核心命题：<strong>医生能治的是病灶，但控制复发靠的是诱因管理。诱因管理必须靠患者自己——所以患者必须懂为什么。</strong></p>
+
+  <h3>1. 各病种主要诱因排序</h3>
+  <table>
+    <tr><th>权重</th><th>银屑病</th><th>白癜风</th></tr>
+    <tr><td>1</td><td>感染（首位触发因素）</td><td>暴晒（约40%患者有暴晒史）</td></tr>
+    <tr><td>2</td><td>情绪/精神压力</td><td>睡眠障碍</td></tr>
+    <tr><td>3</td><td>睡眠障碍</td><td>情绪压力</td></tr>
+    <tr><td>4</td><td>肥胖（三高）</td><td>肥胖</td></tr>
+    <tr><td>5</td><td>饮食/饮酒</td><td></td></tr>
+    <tr><td>6</td><td>治疗不充分（健好就收）</td><td></td></tr>
+  </table>
+
+  <h3>2. 发病机制通俗化——免疫"军队"比喻</h3>
+  <div class="quote">
+    你这个病是因为你身体的防疫系统——你可以理解为你体内的保护身体的一支军队——他本来应该能识别你正常的皮肤，现在由于某种原因他不能识别了，把你的皮肤当成了外来的敌人，加以攻击和破坏，从而在这块皮肤产生了红、肿、热、痒这些炎症——这就是你这个病的发病原因。
+  </div>
+  <div class="quote">
+    先天遗传的原因我们现在解决不了，但是这个病的发作往往都是有诱因的。我们可以控制这个诱因，从而减少或减轻你的发病。即使治好了，也能减少复发。
+  </div>
+  <p><strong>为什么必须讲懂基础：</strong></p>
+  <ul>
+    <li>基础讲清楚了→后续睡眠管理、肥胖管理就"顺理成章"</li>
+    <li>基础讲不清楚→后面说"睡不好会导致复发"患者不理解、不重视</li>
+  </ul>
+  <div class="quote">
+    你们要讲睡眠的重要性，病人为什么要重视？因为睡眠不足会让免疫系统的识别障碍进一步加重，让攻击变得更广泛，同时让皮肤的修复能力下降——这两件事一叠加，你的病就复发了。
+  </div>
+
+  <h3>3. 睡眠管理</h3>
+  <p><strong>睡眠不足导致三件事：</strong></p>
+  <ol>
+    <li><strong>免疫功能失常</strong>：识别功能进一步下降，对黑素细胞/表皮的攻击增强</li>
+    <li><strong>修复能力下降</strong>：皮肤再生能力减弱</li>
+    <li><strong>氧化应激增加</strong>：产生更多自由基，直接杀伤黑素细胞</li>
+  </ol>
+
+  <p><strong>褪黑素的作用：</strong>调节睡眠的关键激素。睡眠不好→褪黑素分泌减少→进一步加重免疫紊乱和修复障碍。</p>
+
+  <p><strong>数据支撑：</strong></p>
+  <div class="quote">
+    2024年一项<span class="data-point">1890万人</span>的大数据调查：睡眠好的患者比睡眠不好的患者，复发风险低<span class="data-point">50%</span>。这个P值一定是小于0.05的，统计学上站得住。
+  </div>
+
+  <p><strong>判断患者是否真正睡眠不好：</strong>个体对照 vs 群体对照</p>
+  <table>
+    <tr><th>方法</th><th>说明</th><th>可靠性</th></tr>
+    <tr><td>群体对照</td><td>正常值"七八个小时"对标</td><td>低——个体差异大</td></tr>
+    <tr><td><strong>自身对照</strong></td><td><strong>跟患者自己好的时候比</strong></td><td><strong>高</strong></td></tr>
+  </table>
+  <div class="quote">
+    你正常的时候一晚上睡几个小时？——四个？那现在呢？——还是四个。那没问题，你一直都这样。那如果过去一直睡七个小时，最近一礼拜只剩四个小时——这才叫真正的睡眠问题。
+  </div>
+  <p><strong>个体差异案例：</strong>董事长每天都睡四个小时，不影响免疫力。但教授必须睡七个小时，睡四个小时两天就顶不住。不能拿一个标准套所有人。</p>
+
+  <p><strong>睡眠不好的首位原因——玩手机：</strong></p>
+  <ul>
+    <li>刷短视频、玩游戏成瘾</li>
+    <li>具体原因要问清楚：是游戏停不下来？还是刷视频不自觉？</li>
+    <li>话术：告诉患者睡不好→钱白花了（一疗程几千块，一夜回到解放前）</li>
+  </ul>
+
+  <p><strong>第二位原因——情绪/压力/焦虑：</strong></p>
+  <div class="quote">
+    我问'你压力大吗？'——他说'不大'。你再问'你为什么睡不着？'——他十有八九说'没什么大事，就是睡不着'。你要换一种方式，从外围切入，让他自己说出来。
+  </div>
+
+  <p><strong>解决睡眠的方法因人而异：</strong></p>
+  <ul>
+    <li>有的人听助眠音乐有效</li>
+    <li>有的人听有声书/故事有效</li>
+    <li>有的人需要采取行为干预（定时关机）</li>
+    <li>严重时可以短期用助眠药物</li>
+  </ul>
   <div class="quote">
     你不能让一个爱听重金属的人去听轻音乐。要了解他喜欢什么，针对性地建议。
   </div>
 
-  <h3>3. 暴晒管理</h3>
-  <p>40%的白癜风患者发病或加重与暴晒有关。保护手段需个体化：</p>
+  <h3>4. 暴晒管理</h3>
   <ul>
-    <li><strong>学生</strong>：戴口罩，上课期间不出门</li>
-    <li><strong>外工作者</strong>：广谱防晒霜 + 防晒衣帽</li>
-    <li><strong>室内工作者</strong>：通勤期间注意防护</li>
+    <li><span class="data-point">40%</span>的白癜风患者发病或加重与暴晒有关</li>
+    <li>研究表明：75%的白癜风患者发病前有暴晒史</li>
+    <li>暴晒导致氧化应激→杀伤黑素细胞</li>
   </ul>
+  <p><strong>保护手段个体化：</strong></p>
+  <table>
+    <tr><th>场景</th><th>建议方案</th></tr>
+    <tr><td>学生（学校）</td><td>戴口罩，上课期间不出门</td></tr>
+    <tr><td>外工作者</td><td>广谱防晒霜 + 防晒衣帽</td></tr>
+    <tr><td>室内工作者</td><td>通勤期间注意防护</td></tr>
+  </table>
+  <p><strong>注意：</strong>不能只说"不能晒"，还要给出可执行的方案。口罩要透气、防紫外线（非防疫口罩）。</p>
 
-  <h3>4. 肥胖管理</h3>
+  <h3>5. 肥胖管理</h3>
+  <table>
+    <tr><th>体重状态</th><th>风险增加</th></tr>
+    <tr><td>超重（BMI≥25）</td><td>19%</td></tr>
+    <tr><td>肥胖（BMI≥28）</td><td><span class="data-point">300%-830%</span></td></tr>
+  </table>
+  <p><strong>BMI测量规范：</strong>脱鞋、穿平底鞋测身高→穿单衣测体重→自动计算→写入系统</p>
+  <p><strong>减重方案：</strong></p>
   <ul>
-    <li>超重（BMI≥25）：风险增加19%</li>
-    <li>肥胖（BMI≥28）：风险增加300%-830%</li>
-    <li>管住嘴 + 迈开腿 + 每周两次体重报告（监督机制）</li>
+    <li><strong>管住嘴：</strong>了解患者饮食习惯，找出增重原因，提供替代方案而非简单禁止</li>
+    <li><strong>迈开腿：</strong>了解患者条件，制定可执行方案</li>
+    <li><strong>监督机制：</strong>每周至少报告两次体重，不降反升→回院复诊</li>
   </ul>
-
-  <h3>5. 发病原因通俗化——"军队"比喻</h3>
   <div class="quote">
-    你这个病是因为你身体的防疫系统——你可以理解为你体内的保护身体的一支军队——他本来应该能识别你正常的皮肤，现在由于某种原因不能识别了，把你的皮肤当成了外来的敌人，加以攻击和破坏。
+    有两件事对患者是强有力的：第一个你的病，第二个你的钱。
   </div>
-  <p>基础讲清楚了 → 后续睡眠管理、肥胖管理就"顺理成章"。基础讲不清楚 → 患者不理解、不重视。</p>
+
+  <h3>6. 医疗安全——"厨房奶酪"模型</h3>
+  <div class="quote">
+    医疗安全就像瑞士奶酪——每一片都有洞。医生这片的洞，护士这片的洞，如果所有洞都在同一个位置，事情就发生了。但如果任何一片的洞被堵上，错误就不会传到患者身上。
+  </div>
+  <p><strong>应用到沟通：</strong>医生讲过了→医助再讲→护士最后确认——每一个环节都在堵洞。最后一道关口是护士，这个关口漏了→所有前面的努力白费。</p>
+
+  <h3>7. 公立医院不做诱因管理——这是我们的竞争力</h3>
+  <div class="quote">
+    我们必须把一半以上的时间和精力放到诱因上。我们有这个时间，就是不往这上面放——就盯着308、311、中药，你想靠这些超越公立医院，那是做梦。
+  </div>
+  <div class="quote">
+    公立医院为什么不做这些？因为难。容易的话他们早做了。所以我们做了，这就是我们的竞争力。
+  </div>
 </section>
 
-<!-- ═══════════ 7. 设备采购 ═══════════ -->
+<!-- ═══ 9. 设备采购 ═══ -->
 <section id="procurement">
-  <h2>七、设备采购——科学决策</h2>
-  <p class="tag tag-management" style="font-size:.85rem;padding:4px 14px">12.06 · 12.22 · 共25段视频</p>
+  <h2>九、设备采购——科学决策全流程</h2>
+  <p><span class="tag tag-management">12.06</span> <span class="tag tag-management">12.22</span> 共25段视频</p>
 
   <h3>1. 采购会议标准流程</h3>
+  <div class="quote">
+    稍微有点管理经验的人都知道，采购院长拍脑子——不行。这样做一定失败，十有八九完蛋。
+  </div>
+
   <table>
     <tr><th>步骤</th><th>内容</th><th>负责方</th></tr>
     <tr><td>1. 设备介绍</td><td>供应商介绍产品性能</td><td>供应商</td></tr>
     <tr><td>2. 功能分析</td><td>评估是否满足需求</td><td>使用者（医生/医助）</td></tr>
     <tr><td>3. 优缺点分析</td><td>专业角度评估</td><td>技术/信息部门</td></tr>
-    <tr><td>4. 成本核算</td><td>投资回报周期</td><td>财务</td></tr>
+    <tr><td>4. 成本核算</td><td>投资回报周期计算</td><td>财务</td></tr>
     <tr><td>5. 条件谈判</td><td>保修、售后、付款条款</td><td>采购</td></tr>
     <tr><td>6. 合同签署</td><td>所有条件写入协议</td><td>院长</td></tr>
   </table>
+  <p><strong>教授批评：</strong>本期财务人员未参会是一大缺失。采购决策必须有财务参与成本核算。</p>
 
-  <h3>2. 皮肤镜影像系统方案对比</h3>
+  <h3>2. 皮肤镜影像系统——三个候选方案（12.06）</h3>
   <table>
-    <tr><th>方案</th><th>价格</th><th>回收周期</th><th>核心差异</th></tr>
-    <tr><td>方案A（中端）</td><td>~60万</td><td>约2年</td><td>全身自动扫描、自动面积计算、三种光源</td></tr>
-    <tr><td>方案B（经济）</td><td>~16万</td><td>约3年</td><td>手动逐部位拍摄、需人工估算面积</td></tr>
+    <tr><th>方案</th><th>价格</th><th>类型</th><th>关键特征</th></tr>
+    <tr><td>高端</td><td>~400万+</td><td>立体成像</td><td>功能全面，月折旧12.5万，超出预算</td></tr>
+    <tr><td>方案A（中端）</td><td>~60万</td><td>光学拍照</td><td>全身自动扫描、自然光+偏振光+皮肤镜三种光源、自动面积计算</td></tr>
+    <tr><td>方案B（经济）</td><td>~16万</td><td>手动+自动分析</td><td>手动逐部位拍摄、需人工估算面积</td></tr>
   </table>
 
-  <h3>3. 流式细胞仪评估</h3>
-  <p>价格约700万+，教授持谨慎态度："要用数据说话，而不是感觉。如果有700万的设备投入，需要看它到底能解决多少问题。"</p>
+  <h4>核心功能对比</h4>
+  <table>
+    <tr><th>功能</th><th>方案A（60万）</th><th>方案B（16万）</th></tr>
+    <tr><td>自动扫描</td><td>全身自动扫描</td><td>手动逐部位拍摄</td></tr>
+    <tr><td>拍照模式</td><td>自然光+偏振光+皮肤镜三种</td><td>单一镜头需切换</td></tr>
+    <tr><td>面积计算</td><td>自动计算（误差5-10%）</td><td>需人工估算（误差高达50%）</td></tr>
+    <tr><td>对比分析</td><td>自动生成对比图像</td><td>手动对比</td></tr>
+    <tr><td>人体图示</td><td>自动标记部位</td><td>无此功能</td></tr>
+  </table>
 
+  <h4>成本核算与回收周期</h4>
+  <table>
+    <tr><th>项目</th><th>方案A（60万）</th><th>方案B（16万）</th></tr>
+    <tr><td>定价（拟定）</td><td>100元/次</td><td>100元/次</td></tr>
+    <tr><td>白癜风初诊</td><td>~2000人次/年</td><td>~2000人次/年</td></tr>
+    <tr><td>银屑病初诊</td><td>~3000人次/年</td><td>~3000人次/年</td></tr>
+    <tr><td><strong>回收周期</strong></td><td><strong>约2年</strong></td><td><strong>约3年</strong></td></tr>
+    <tr><td>每次检查成本</td><td>约9元</td><td>较低</td></tr>
+    <tr><td>定价300元则毛利</td><td>291元/次</td><td>—</td></tr>
+  </table>
   <div class="quote">
-    什么是科学决策？拿数字说话，靠比较设计，而不是跟着感觉走。我感觉不行——我们过去靠感觉出过多少问题。
+    即使病人量不增加，方案A两年回收，方案B三年回收。电子设备一般用5-8年没问题，后面都是纯利润。
+  </div>
+  <div class="quote">
+    你们两个院长自己决定，不用问董事长——花个几十万的小事，别啥都去干扰董事长。
   </div>
 
-  <h3>4. 合同条款要点</h3>
+  <h4>关键决策点</h4>
+  <div class="quote">
+    我比较关心的是这个设备速度到底多长。如果方案A全身扫描跟我们手拍差不多，我干嘛要买它？
+  </div>
+  <p><strong>决定前要求：</strong></p>
+  <ol>
+    <li>看完整的不间断操作视频</li>
+    <li>找一名全身散发型白癜风患者实际操作</li>
+    <li>对比方案A和方案B的实际操作时间</li>
+  </ol>
+
+  <h3>3. 光学vs数码成像</h3>
   <ul>
-    <li>保修内容范围 + 响应时间（24小时到现场）</li>
-    <li>修复时限（3天内）+ 违约责任</li>
-    <li>付款：安装验收后付部分，使用3-6个月后付尾款</li>
-    <li>耗材清单和价格、过保后维修费用标准</li>
+    <li><strong>光学成像</strong>：色彩还原真实，拍摄效果接近肉眼所见</li>
+    <li><strong>数码成像</strong>：方便快捷，但色彩可能有偏差</li>
+    <li><strong>面积计算误差</strong>：设备自动计算&lt;5% vs 人工估算可达50%</li>
   </ul>
+
+  <h3>4. 分期命名争议</h3>
+  <p>教授对医院使用的分期命名提出异议：</p>
+  <ul>
+    <li>当前使用："好转期/恶化期/无变化"</li>
+    <li>教授观点：分期命名应该有医学依据、能被同行认可</li>
+    <li>不能自己发明一套"自创分期"</li>
+  </ul>
+
+  <h3>5. 流式细胞仪评估（~700万+）</h3>
+  <table>
+    <tr><th>维度</th><th>评估</th></tr>
+    <tr><td>设备价格</td><td>约700万+</td></tr>
+    <tr><td>每次检测成本</td><td>约300-400元（试剂耗材）</td></tr>
+    <tr><td>检测指标</td><td>CD4/CD8 T细胞亚群、线粒体质量、线粒体膜电位</td></tr>
+    <tr><td>临床价值</td><td>判断免疫状态、指导生物制剂选择、感染风险评估</td></tr>
+    <tr><td>教授立场</td><td>谨慎——性价比有待验证，临床指导价值目前主要是研究层面</td></tr>
+  </table>
+  <div class="quote">
+    要用数据说话，而不是感觉。如果有700万的设备投入，我们需要看它到底能解决多少问题。如果性价比不高，不如把钱花在更直接的地方。
+  </div>
+
+  <h3>6. 合同条款要点</h3>
+  <table>
+    <tr><th>条款项</th><th>要求</th></tr>
+    <tr><td>保修期</td><td>明确时长，包含保修内容范围</td></tr>
+    <tr><td>响应时间</td><td>24小时内到达现场（要求有本地服务点）</td></tr>
+    <tr><td>修复时限</td><td>3天内修复恢复使用</td></tr>
+    <tr><td>违约责任</td><td>延期未修则赔偿医院损失</td></tr>
+    <tr><td>付款条件</td><td>安装验收后付部分，使用3-6个月后付尾款</td></tr>
+    <tr><td>耗材清单</td><td>质保期后的维修费用和耗材价格写入合同</td></tr>
+  </table>
+  <div class="quote">
+    保修、售后、培训这些都要写到合同里，不能口头答应。到时候他不认账，你有合同追责。
+  </div>
+
+  <h3>7. 科学决策四步法</h3>
+  <div class="diagram">
+    <span class="box-sm">1. 功能分析</span>
+    <span class="arrow">→</span>
+    <span class="box-sm">2. 优劣势分析</span>
+    <span class="arrow">→</span>
+    <span class="box-sm">3. 经济评估</span>
+    <span class="arrow">→</span>
+    <span class="box-sm">4. 条件谈判</span>
+  </div>
+  <div class="quote">
+    什么叫科学决策？拿数字说话，靠比较设计，而不是跟着感觉走。我感觉不行——我们过去靠感觉出过多少问题。
+  </div>
 </section>
 
-<!-- ═══════════ 8. 市场营销 ═══════════ -->
+<!-- ═══ 10. 市场营销 ═══ -->
 <section id="marketing">
-  <h2>八、线上市场营销</h2>
-  <p class="tag tag-marketing" style="font-size:.85rem;padding:4px 14px">12.23 · 16段视频</p>
+  <h2>十、线上市场营销</h2>
+  <p><span class="tag tag-marketing">12.23</span> 16段视频 · 董事长亲自督战</p>
+
+  <div class="quote">
+    我们的命脉——是我们的线上命脉，而且是导项。但是大家可能已经感觉到，快走到头了，压力巨大，导项成本也越来越高。
+  </div>
 
   <h3>1. 短视频平台引流策略</h3>
+
+  <h4>搜索词条优化</h4>
   <ul>
-    <li><strong>搜索词条优化</strong>——站在患者角度思考他们会搜什么关键词</li>
-    <li><strong>治疗前后对比图</strong>——一张图的信息量远超1000个字</li>
-    <li><strong>图片拍摄质量</strong>——清晰、真实、有说服力</li>
+    <li><strong>核心问题：</strong>患者通过什么关键词找到医院视频？</li>
+    <li>需要站在患者角度思考——他们会搜什么词？</li>
+    <li>排查现有视频标题、描述中的关键词是否精准</li>
+    <li>对比同行/竞争对手的搜索策略</li>
+    <li>模拟患者搜索，看什么关键词能搜到自己的视频</li>
   </ul>
 
-  <h3>2. 线上回复与转化</h3>
+  <h4>治疗前后对比图的投放策略</h4>
+  <div class="quote">
+    哪一个给人影响更深刻一点？更抓人的眼球？不拿照片放上面，用文字说几句话——我刚才看你们很快就看中了，而且用心在看。
+  </div>
   <ul>
-    <li>回复要及时、专业、有温度——避免模板式回复</li>
-    <li>先理解患者想问什么，再回答——不急于推销</li>
-    <li>费用透明化——用平均数的同时说明个体差异</li>
+    <li>一张对比图的信息量远超1000个字</li>
+    <li>照片质量必须高——清晰、真实、有说服力</li>
+    <li>配上简短的文字说明，不能只有图片</li>
+    <li>从患者角度思考：什么样的内容能让他们"心动"</li>
+    <li>免费内容比付费内容更吸引人</li>
   </ul>
 
-  <h3>3. 核心原则：线上线下一体化</h3>
+  <h3>2. 平台审核与合规</h3>
+  <ul>
+    <li>短视频平台对医疗健康类内容的审核越来越严</li>
+    <li>治疗前后对比图可能被判定为"夸大宣传"</li>
+    <li>某些关键词可能被限流或屏蔽</li>
+    <li>避免使用绝对化语言（"保证治愈""100%有效"等）</li>
+    <li>用真实案例说话，注意隐私保护和合规要求</li>
+  </ul>
+
+  <h3>3. 模拟患者从线上到线下完整流程</h3>
+  <p>教授安排人员模拟真实患者，从线上看到视频后发起咨询，跟踪完整互动过程，发现的核心问题：</p>
+  <ul>
+    <li>线上客服回复过于<strong>机械</strong>，缺乏人性化</li>
+    <li>未能快速抓住患者的<strong>核心关切</strong></li>
+    <li>响应速度和时间节点有待优化</li>
+    <li>从线上到线下的<strong>转化路径不够顺畅</strong></li>
+  </ul>
+  <p><strong>改进方向：</strong></p>
+  <ul>
+    <li>客服话术要更贴近患者的真实心理</li>
+    <li>快速识别患者的病种和需求阶段</li>
+    <li>线上沟通要为线下就诊做好铺垫</li>
+  </ul>
+
+  <h3>4. 就诊费用沟通</h3>
+  <div class="quote">
+    你报平均数才能反映大概率。如果你只取其中一个，说两三千块钱，结果病人来了发现不是，他就不信任你了。
+  </div>
+  <ul>
+    <li>费用透明化——不能含糊其辞</li>
+    <li>给出平均费用范围而非固定价格</li>
+    <li>解释费用构成——让患者知道钱花在哪里</li>
+    <li>避免诱导——不能说"两三千块钱"结果实际远高于此</li>
+  </ul>
+
+  <h3>5. 董事长整改指示</h3>
+  <ul>
+    <li>线上营销必须与线下服务质量匹配</li>
+    <li>不能为了引流而虚假宣传——<strong>口碑才是长久之计</strong></li>
+    <li>要求各部门限期整改，拿出具体方案</li>
+    <li>建立可量化的效果评估机制</li>
+  </ul>
+
+  <h3>6. 核心原则：线上线下一体化</h3>
   <div class="quote">
     线上说的和线下做的必须一致。线上承诺的，护理团队必须在线下兑现。
   </div>
+  <p><strong>内容原则：</strong></p>
+  <ul>
+    <li>不能自说自话——不能只从医院角度讲"我们有什么"</li>
+    <li>要从患者角度讲"你能得到什么"</li>
+    <li>内容是给患者看的，不是给自己看的</li>
+  </ul>
+  <p><strong>真实患者疗效图片用于引流：</strong></p>
+  <ul>
+    <li>用真实患者案例比任何广告都更有说服力</li>
+    <li>必须严格保护患者隐私（脱敏处理）</li>
+    <li>合规是底线——医疗营销必须在合规框架内运作</li>
+  </ul>
 </section>
 
-<!-- ═══════════ 9. 管理体系 ═══════════ -->
+<!-- ═══ 11. 管理体系 ═══ -->
 <section id="management">
-  <h2>九、管理体系</h2>
-  <p class="tag tag-management" style="font-size:.85rem;padding:4px 14px">12.13 · 12.15 · 12.29 · 12.30 · 共56段视频</p>
+  <h2>十一、管理体系</h2>
+  <p><span class="tag tag-management">12.13</span> <span class="tag tag-management">12.15</span> <span class="tag tag-management">12.29</span> <span class="tag tag-management">12.30</span> 共56段视频</p>
 
-  <h3>1. 管理总纲</h3>
+  <h3>1. 经验管理 vs 科学管理</h3>
+  <table>
+    <tr><th></th><th>经验管理</th><th>科学管理</th></tr>
+    <tr><td>决策方式</td><td>"我觉得对，就这样做"</td><td>基于数据和事实</td></tr>
+    <tr><td>标准</td><td>靠感觉、靠个人判断</td><td>有标准、有流程、有考核</td></tr>
+    <tr><td>可持续性</td><td>依赖个人能力</td><td>系统化运作</td></tr>
+  </table>
+  <div class="quote">
+    一开始企业规模小的时候，就是经验管理——我觉得对就那样做，我觉得不对就不能这样做。但当规模扩大后，必须转向科学管理。
+  </div>
+
+  <h3>2. 五大管理维度（12.30）</h3>
+  <table>
+    <tr><th>维度</th><th>核心</th><th>说明</th></tr>
+    <tr><td><strong>层级化管理</strong></td><td>逐级负责</td><td>上级不越级指挥（但可越级检查），下级不越级汇报（但可越级申诉）</td></tr>
+    <tr><td><strong>系统化管理</strong></td><td>整体思维</td><td>把医院当做一个整体来看待——各子系统之间有关联</td></tr>
+    <tr><td><strong>个性化管理</strong></td><td>因地制宜</td><td>"管理无定式"——根据一线调查结果决策</td></tr>
+    <tr><td><strong>规范化管理</strong></td><td>标准可执行</td><td>调查→分析→修改规范→建立考核→闭环</td></tr>
+    <tr><td><strong>流程化管理</strong></td><td>步骤清晰</td><td>目标→步骤→标准→时限，四个要素缺一不可</td></tr>
+  </table>
+
+  <h4>层级化管理的原则</h4>
+  <ul>
+    <li>每层有每层的职责和权限</li>
+    <li>上级不越级指挥，但可以越级检查</li>
+    <li>下级不越级汇报，但可以越级申诉</li>
+  </ul>
+
+  <h4>个性化管理——管理无定式</h4>
+  <div class="quote">
+    什么叫管理无定式？你要根据你的一线调查、调查的结果来决策应该怎么做。天时、地利、人和——具体问题具体对待。
+  </div>
+  <table>
+    <tr><th>层面</th><th>含义</th></tr>
+    <tr><td>管理方法个性化</td><td>不同医院、不同阶段用不同方法</td></tr>
+    <tr><td>治疗方案个性化</td><td>人本位医疗的核心——针对每个患者个体</td></tr>
+    <tr><td>沟通方式个性化</td><td>不同患者用不同的沟通方式</td></tr>
+  </table>
+
+  <h3>3. 规范化的四步法</h3>
+  <ol class="steps">
+    <li><strong>发现问题</strong> —— 深入一线调查，找出"痛点"和"不稳定因素"</li>
+    <li><strong>分析原因</strong> —— 找到根本原因，而非表面原因。"把一个安定的因素解决掉，就已经赢了一大半"</li>
+    <li><strong>修改规则</strong> —— 根据分析结果，修改原来的规定和流程，把纠正措施固化为新的规范</li>
+    <li><strong>建立考核</strong> —— 没有考核的执行等于没有执行。考核要具体、可量化</li>
+  </ol>
+  <div class="quote">
+    你如果光点评，没有任何规范上的改变，没有任何监督考核实施——我告诉你，这件事你点评完就回去了。但是你可以通过这件事，把很多类似的问题都给他改过来。
+  </div>
+
+  <p><strong>规范化闭环：</strong>调查 → 分析 → 修改规范 → 建立考核 → 执行 → 再检查 → 再完善</p>
+
+  <div class="quote">
+    你以为做管理工作只是签签字？如果你这样想，你心里面觉得对不起病人。做管理要对得起良心。
+  </div>
+
+  <h3>4. 三驾马车——目标·培训·考核</h3>
+  <table>
+    <tr><th>体系</th><th>要点</th></tr>
+    <tr><td><strong>目标战略</strong></td><td>医院发展目标明确、可量化、分解到每个部门每个岗位；长期目标与短期目标结合；执行情况定期回顾调整</td></tr>
+    <tr><td><strong>培训体系</strong></td><td>培训不是一次性的，是持续的过程；每个岗位都要有对应的培训计划；培训效果要有评估</td></tr>
+    <tr><td><strong>监督考核</strong></td><td>监督不是"找茬"，是系统运转的必要环节；建立可追溯的监督记录；考核结果用于改进而非惩罚</td></tr>
+  </table>
+
+  <h3>5. 患者分类——标签化管理（12.13）</h3>
+  <table>
+    <tr><th>标签类别</th><th>含义</th><th>管理意义</th></tr>
+    <tr><td>初诊</td><td>第一次来院</td><td>安排30分钟交流时间</td></tr>
+    <tr><td>复诊复查</td><td>回来复查疗效</td><td>按检查时间排</td></tr>
+    <tr><td>单纯检查</td><td>只做检查</td><td>快速通道</td></tr>
+    <tr><td>单纯开药</td><td>只来开药</td><td>1-2分钟，甚至不用见医生</td></tr>
+    <tr><td>单纯治疗</td><td>只来做治疗</td><td>按治疗时间排</td></tr>
+    <tr><td>组合型</td><td>以上多项</td><td>综合计算时间</td></tr>
+  </table>
+
+  <h4>疗效评估标签</h4>
+  <ul>
+    <li>显效 ✅</li>
+    <li>有效 ✅</li>
+    <li><strong>无效 ❗</strong>（最需要关注）</li>
+    <li><strong>恶化 ❗❗</strong>（最可怕——必须单独列出，不能和无效放一起）</li>
+  </ul>
+  <div class="quote">
+    恶化是所有这些里面最可怕的。可是你们全部标出来，就是把恶化跟无效放在一起。
+  </div>
+
+  <h3>6. 线上预约——精确到分钟</h3>
+  <div class="quote">
+    先来后到是唯一让病人接受的排队原则。
+  </div>
+  <p><strong>排班逻辑：</strong></p>
+  <ul>
+    <li>系统根据上一个病人的类型和预计时间，自动计算下一个病人的精确时间点</li>
+    <li>不是给时间段（如"9:00-10:00"）→ 而是给精确时间（如"9:07"）</li>
+    <li>病人到的时间就能看</li>
+  </ul>
+  <p><strong>特殊情况处理：</strong></p>
+  <ul>
+    <li>临时到院的 → 系统自动找出最近的空闲时间</li>
+    <li>预约取消 → 自动通知候补名单上的病人</li>
+    <li>医生提前看完 → 系统自动将后续病人时间前移并通知</li>
+    <li>远方来的患者（如新疆、内蒙古）→ 特殊情况特殊处理</li>
+  </ul>
+
+  <h4>周末排班争议</h4>
+  <div class="quote">
+    两害取其轻。你全都挤到周末，结果医生忙不过来，沟通不到位，患者体验差，治疗没效果，最后不来了——你实现了'患者利益至上'了吗？
+  </div>
+
+  <h3>7. 患者信息采集——让病人在家填</h3>
+  <p><strong>三大好处：</strong></p>
+  <ol>
+    <li>节省在医院的时间（不用到了再填半天）</li>
+    <li>填得更认真（在家有充足时间思考）</li>
+    <li>医生提前看到信息，提高诊疗效率</li>
+  </ol>
+  <p><strong>引导话术：</strong></p>
+  <div class="quote">
+    您在家填好这个，到医院就不用等了。到了医院我们直接给您看。如果不填，到了医院病人多的时候您可能要排队等很久。家里有孩子的话，可以让孩子帮您填一下。
+  </div>
+
+  <h3>8. 行为模拟培训</h3>
+  <table>
+    <tr><th>培训层次</th><th>做法</th><th>效果</th></tr>
+    <tr><td>讲课</td><td>讲理论、讲要求</td><td>最弱，记不住</td></tr>
+    <tr><td>演示</td><td>示范正确的做法</td><td>中等</td></tr>
+    <tr><td><strong>行为模拟</strong></td><td>让学员当场上台做，纠正</td><td><strong>最有效</strong></td></tr>
+  </table>
+  <p><strong>标准流程：</strong></p>
+  <ol class="steps">
+    <li>先讲"为什么"（理解原理）</li>
+    <li>示范正确做法</li>
+    <li>让学员现场做</li>
+    <li>现场纠正</li>
+    <li>下指标：<strong>两天内达到标准</strong></li>
+    <li>到期考核，不过关扣分</li>
+  </ol>
+  <div class="quote">
+    培训不是讲课，是行为模拟。你上去做，我看着，纠正你，你再做——这才叫培训。
+  </div>
+
+  <h3>9. 308 vs 311 话术培训案例</h3>
+  <div class="case-box">
+    <h4>📌 错误示范</h4>
+    <p>"308能让你长出小黑点…308深度可以到真皮层…311深度比较浅…"</p>
+    <p><strong>问题：</strong>强调"308"这个数字毫无意义——病人不需要记住机器型号。速度太快。没有从病人最关心的点出发。</p>
+  </div>
+  <div class="case-box">
+    <h4>📌 教授的改进话术（对一个12岁男孩）</h4>
+    <div class="quote">
+      昨天那个治疗比较浅，是防止你的白斑扩大的。今天这个治疗比较深，是能让你的白色地方恢复成正常颜色的。一个防扩散、一个恢复色——两个不一样，今天这个正好是让你恢复颜色的。
+    </div>
+    <p><strong>效果：</strong>30秒讲完 → 直接开始操作 → 边做边说 → 2分钟完成</p>
+  </div>
+
+  <h3>10. 抽血规范培训</h3>
+  <table>
+    <tr><th>项目</th><th>规范</th></tr>
+    <tr><td>粗血管</td><td>可用大号针头，角度可大（30度）</td></tr>
+    <tr><td>细血管</td><td>必须用小号针头，角度要小（15-20度）</td></tr>
+    <tr><td>进针原理</td><td>粗的血管空间大，30度进去不会扎穿后壁。细的血管空间小，角度大了刚进前壁就扎到后壁了。15-20度平行进去，沿着血管走，不容易扎穿</td></tr>
+    <tr><td>培训方法</td><td>画图讲解原理，不能只教"怎么做"</td></tr>
+  </table>
+
+  <h3>11. 人员参会率管理（12.15）</h3>
+  <table>
+    <tr><th>阶段</th><th>方法</th><th>效果</th></tr>
+    <tr><td>1.0</td><td>纸张签字</td><td>人多时混乱</td></tr>
+    <tr><td>2.0</td><td>指纹签到</td><td>可追溯</td></tr>
+    <tr><td>3.0</td><td>签字+签退</td><td>防止中途离场</td></tr>
+    <tr><td><strong>4.0</strong></td><td><strong>结果导向</strong></td><td>以效果考核代替强制签到</td></tr>
+  </table>
+
+  <div class="case-box">
+    <h4>📌 重庆某区人民医院案例</h4>
+    <div class="quote">
+      缺席一分钟扣十块钱，一场会议一小时就是600块。
+    </div>
+    <ul>
+      <li>院长和书记去区里开会迟到20分钟，每人自扣上千元</li>
+      <li>手机响铃扣分</li>
+      <li><strong>不到两个月，无人玩手机、无人交头接耳</strong></li>
+    </ul>
+    <div class="quote" style="margin-top:8px">
+      公立医院是官本位体制都能管成这样，你们更没理由管不好。关键就是标准不严格。
+    </div>
+  </div>
+
+  <h3>12. 医生管理——填写规范与病历系统</h3>
+  <div class="quote">
+    老医生是信息化的最大阻力。怎么解决？你不用就别看病了，病人传给别人看。
+  </div>
+  <p><strong>管理原则：</strong></p>
+  <ul>
+    <li>诊疗决策（诊断、用药）→ 尊重医生意见</li>
+    <li><strong>管理事项</strong>（填写规范、流程要求）→ 管理者有权坚持</li>
+    <li>医生拒绝执行 → 处分，甚至停止工作</li>
+  </ul>
+
+  <h3>13. 满意度调查改革</h3>
+  <div class="quote">
+    你问'满意不满意'——他说比较满意，但你不知道他到底对哪里满意、哪里不满意，你改什么？
+  </div>
+  <p><strong>改革方向——问具体行为：</strong></p>
+  <table>
+    <tr><th>不要问</th><th>要问</th></tr>
+    <tr><td>"你对医生满意吗？"</td><td>"医生有没有告诉你得的是什么病？"</td></tr>
+    <tr><td>"护士态度好吗"</td><td>"护士对你笑了吗"（是/否）</td></tr>
+    <tr><td>"总体满意度"</td><td>问病人"你知道自己什么病吗" → 答不上来→医生扣分</td></tr>
+  </table>
+  <div class="quote">
+    十个病人九个说护士笑了——那就是90%做到了。立刻知道改哪里。
+  </div>
+
+  <h3>14. 各岗位职责体系（12.29）</h3>
+  <table>
+    <tr><th>岗位/部门</th><th>人本位职责要求</th></tr>
+    <tr><td><strong>医生</strong></td><td>8个问题沟通、依靠证据的诊断、个体化治疗、多学科协作</td></tr>
+    <tr><td><strong>护士</strong></td><td>独立观察评估、操作执行、患者教育、早期康复——"护理是一个完全独立的学科"</td></tr>
+    <tr><td><strong>医助</strong></td><td>检查沟通、收费沟通、治疗交接、离院指导、随访答疑</td></tr>
+    <tr><td><strong>检验科</strong></td><td>按时出报告（急诊半小时内、常规按规范）、质控体系、数据准确性</td></tr>
+    <tr><td><strong>影像科</strong></td><td>清晰标注、诊断支持、影像资料管理</td></tr>
+    <tr><td><strong>药剂科</strong></td><td>审方（不只是发药）、合理用药、药物相互作用监测、不良反应监测</td></tr>
+    <tr><td><strong>病案管理</strong></td><td>完整性、规范性、保密性——目前缺乏系统性管理</td></tr>
+    <tr><td><strong>导医</strong></td><td>主动巡查、主动发现需要帮助的患者、关注等候区状态</td></tr>
+  </table>
+
+  <h3>15. 定价策略</h3>
+  <div class="quote">
+    我们的治疗比别人贵，但贵要有贵的道理。不是讲价格高，是讲为什么值这个价。
+  </div>
+  <p><strong>可以支撑高价的理由：</strong></p>
+  <ul>
+    <li>恢复速度快（别处3个月，这里1个月）</li>
+    <li>复发率低（别处60%，这里20%）</li>
+    <li>疼痛感轻（别处疼3天，这里不疼）</li>
+  </ul>
+  <div class="quote">
+    靠服务态度是不能支撑高价的。必须从专业角度、从疗效角度让患者觉得值。
+  </div>
+
+  <h3>16. 管理理念与方法论</h3>
+  <div class="quote">
+    把要求变成员工的行为——这才叫管理能力。写在纸上那不叫管理能力，那叫文字能力。
+  </div>
+  <ul>
+    <li><strong>系统化思维：</strong>"很多问题靠一个人解决不了。涉及多个部门的，必须上升到院长层面协调"</li>
+    <li><strong>避免"清谈"陷阱：</strong>"先定大框架，再去讨论细节。不要一开始就钻到细节里"</li>
+    <li><strong>先原则后例外：</strong>"先满足大多数病人（80%），再去处理少数例外（20%）"</li>
+    <li><strong>培训要讲为什么：</strong>"不讲为什么的培训是无效的"</li>
+  </ul>
+
+  <h3>管理体系全景图</h3>
   <div class="diagram">
     <div class="box">人本位医疗管理体系</div>
     <div style="margin:12px 0">
-      <div><span class="box-sm">层级化管理</span> <span class="arrow">→</span> 逐级负责</div>
-      <div><span class="box-sm">系统化管理</span> <span class="arrow">→</span> 整体思维</div>
-      <div><span class="box-sm">个性化管理</span> <span class="arrow">→</span> 因地制宜</div>
-      <div><span class="box-sm">规范化管理</span> <span class="arrow">→</span> 标准可执行</div>
-      <div><span class="box-sm">流程化管理</span> <span class="arrow">→</span> 步骤清晰</div>
+      <div class="group-label">五大管理维度</div>
+      <span class="box-sm">层级化</span>
+      <span class="box-sm">系统化</span>
+      <span class="box-sm">个性化</span>
+      <span class="box-sm">规范化</span>
+      <span class="box-sm">流程化</span>
     </div>
-    <div style="margin:8px 0">
+    <div style="margin:10px 0">
+      <div class="group-label">三驾马车</div>
       <span class="box-sm">目标战略</span>
       <span class="box-sm">培训体系</span>
       <span class="box-sm">监督考核</span>
     </div>
-    <div class="arrow">↓</div>
-    <div style="font-size:.85rem;color:var(--text-light)">管理闭环：调查 → 分析 → 制定规范 → 执行 → 监督 → 发现问题 → 再改进</div>
+    <div style="margin:10px 0">
+      <div class="group-label">管理闭环</div>
+      <span class="box-sm">调查</span>
+      <span class="arrow">→</span>
+      <span class="box-sm">分析</span>
+      <span class="arrow">→</span>
+      <span class="box-sm">规范</span>
+      <span class="arrow">→</span>
+      <span class="box-sm">执行</span>
+      <span class="arrow">→</span>
+      <span class="box-sm">监督</span>
+      <span class="arrow">→</span>
+      <span class="box-sm">再改进</span>
+    </div>
   </div>
 
-  <h3>2. 科学管理 vs 经验管理</h3>
   <div class="quote">
-    经验管理——我觉得对就那样做，我觉得不对就不能这样做。科学管理——拿数字说话，靠证据决策。
+    今天是我来这最后一天，给大家介绍一下管理。今天是系统地讲——让大家系统地知道什么叫医院管理，医院管理都由哪些组成部分。
   </div>
-
-  <h3>3. 各岗位职责体系</h3>
-  <table>
-    <tr><th>岗位/部门</th><th>人本位职责要求</th></tr>
-    <tr><td>医生</td><td>8个问题沟通、依靠证据的诊断、个体化治疗</td></tr>
-    <tr><td>护士</td><td>独立观察评估、操作执行、患者教育、早期康复</td></tr>
-    <tr><td>医助</td><td>检查沟通、收费沟通、治疗交接、离院指导</td></tr>
-    <tr><td>检验科</td><td>按时出报告（急诊半小时内）、质控体系</td></tr>
-    <tr><td>影像科</td><td>清晰标注、诊断支持</td></tr>
-    <tr><td>药剂科</td><td>审方、合理用药、药物监测</td></tr>
-    <tr><td>病案管理</td><td>完整性、规范性、保密性</td></tr>
-  </table>
-
-  <h3>4. 规范化的四步法</h3>
-  <ol>
-    <li><strong>发现问题</strong>——深入一线调查</li>
-    <li><strong>分析原因</strong>——找到根本原因，"把一个安定因素解决就赢了一大半"</li>
-    <li><strong>修改规范</strong>——把纠正措施固化为新规则</li>
-    <li><strong>建立考核</strong>——没有考核的执行等于没有执行</li>
-  </ol>
-
-  <h3>5. 管理工具</h3>
-  <ul>
-    <li><strong>DeepSeek</strong>——用于查找通俗话术、制定个性化方案</li>
-    <li><strong>标签化管理</strong>——对患者分类分层管理</li>
-    <li><strong>精确预约</strong>——线上预约精确到分钟</li>
-    <li><strong>行为模拟培训</strong>——用录像回放进行复盘</li>
-    <li><strong>厨房奶酪安全模型</strong>——多环节堵漏，最后一道关口是护士</li>
-  </ul>
 </section>
 
-<!-- ═══════════ 10. 语录 ═══════════ -->
+<!-- ═══ 12. 语录 ═══ -->
 <section id="quotes">
-  <h2>十、语录精选</h2>
+  <h2>十二、张中南教授语录精选</h2>
 
-  <div class="quote">
-    什么是科学决策？拿数字说话，靠比较设计，而不是跟着感觉走。
-  </div>
-  <div class="quote">
-    语言内容只占沟通效果的30%，肢体语言和表情占了70%。
-  </div>
-  <div class="quote">
-    该说的，一个字都不能少；没必要说的，一个字都别多。
-  </div>
-  <div class="quote">
-    护士是病人的哨兵，是医生的情报人员。
-  </div>
-  <div class="quote">
-    病人露出痛苦表情——这就是标准。你要能看得到。
-  </div>
-  <div class="quote">
-    人类目前已知的疾病中，明确知道发病原因、发病机制和有效治疗的，只有30%。
-  </div>
-  <div class="quote">
-    睡眠好的患者复发风险比睡眠不好的低50%——这是1890万人的数据，不是我感觉。
-  </div>
-  <div class="quote">
-    医疗真正的内涵不是服务，是专业。
-  </div>
-  <div class="quote">
-    先一字不差地模仿，练熟了再发挥。不要一上来就发明创造。
-  </div>
-  <div class="quote">
-    你越让患者听不懂，他越不喜欢。只有他懂了，他才会尊重你——因为他觉得你尊重他。
-  </div>
-  <div class="quote">
-    教授父亲，86岁，心衰加骨折，术后一天站起来——因为早期下地才是科学的。
-  </div>
-  <div class="quote">
-    你不能靠一个大概率来决定你眼前这个病人。你要去查他、去评估他。
-  </div>
-  <div class="quote">
-    一视同仁——你不要看人下菜碟。贫富贵贱，用的心和药一样。
-  </div>
-  <div class="quote">
-    今天我在这，哪怕我带上一个月，也不可能把所有的问题都过一遍。但你们需要把解决所有问题的方法学会。
+  <div class="card-grid">
+    <div class="card">
+      <span class="tag tag-theory">理论</span>
+      <p style="margin-top:6px">"人类目前已知的疾病中，明确知道发病原因、发病机制和有效治疗的，只有30%。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-theory">理论</span>
+      <p style="margin-top:6px">"你不能靠一个大概率来决定你眼前这个病人。你要去查他、去评估他。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-theory">医德</span>
+      <p style="margin-top:6px">"我开掉过两个上海名校的博士生——有学历有资历，但缺少最关键的一条：对病人的认真负责。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-theory">医德</span>
+      <p style="margin-top:6px">"一视同仁——你不要看人下菜碟。贫富贵贱，用的心和药一样。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">沟通</span>
+      <p style="margin-top:6px">"语言内容只占沟通效果的30%，肢体语言和表情占了70%。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">沟通</span>
+      <p style="margin-top:6px">"该说的，一个字都不能少；没必要说的，一个字都别多。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">沟通</span>
+      <p style="margin-top:6px">"医患沟通的目标——不是医生跟病人讲了，而是病人能够自己准确回答。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">沟通</span>
+      <p style="margin-top:6px">"一句话说错，后一万句。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">医助</span>
+      <p style="margin-top:6px">"模仿是最快的学习——一字不差地模仿。等你熟练了，才能用自己的语言。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">医助</span>
+      <p style="margin-top:6px">"贵要承认贵，但是要讲清楚为什么值这个价。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-nursing">护理</span>
+      <p style="margin-top:6px">"护士是病人的哨兵，是医生的情报人员。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-nursing">护理</span>
+      <p style="margin-top:6px">"南丁格尔为什么被称为奠基人？死亡率从44%降到2%。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-nursing">护理</span>
+      <p style="margin-top:6px">"医疗真正的内涵不是服务，是专业。就连给患者洗头，都有专业标准和规范。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-nursing">护理</span>
+      <p style="margin-top:6px">"心理护理不是靠言语在进行，而是靠行动在做。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">诱因</span>
+      <p style="margin-top:6px">"睡眠好的患者复发风险低50%——这是1890万人的数据，不是我感觉。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-clinical">诱因</span>
+      <p style="margin-top:6px">"公立医院为什么不做诱因管理？因为难。我们做了，这就是我们的竞争力。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">采购</span>
+      <p style="margin-top:6px">"什么叫科学决策？拿数字说话，靠比较设计，而不是跟着感觉走。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">采购</span>
+      <p style="margin-top:6px">"采购院长拍脑子——不行。这样做一定失败，十有八九完蛋。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">管理</span>
+      <p style="margin-top:6px">"把要求变成员工的行为——这才叫管理能力。写在纸上那叫文字能力。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">管理</span>
+      <p style="margin-top:6px">"先满足大多数病人（80%），再去处理少数例外（20%）。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">管理</span>
+      <p style="margin-top:6px">"培训不是讲课，是行为模拟。你上去做，我看着，纠正你——这才叫培训。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">管理</span>
+      <p style="margin-top:6px">"管理者就是要把个别的优秀变成系统的标准。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-theory">理论</span>
+      <p style="margin-top:6px">"今天我在这，哪怕带上一个月，也不可能把所有问题过一遍。但你们要学的是解决所有问题的方法。"</p>
+    </div>
+    <div class="card">
+      <span class="tag tag-management">收官</span>
+      <p style="margin-top:6px">"所有方法都教给你们了——以后遇到问题，用这些方法自己去解决。"</p>
+    </div>
   </div>
 </section>
 
-<!-- ═══════════ 11. 日程 ═══════════ -->
+<!-- ═══ 13. 日程 ═══ -->
 <section id="timeline">
-  <h2>十一、培训日程总览</h2>
+  <h2>十三、18天培训日程总览</h2>
 
   <div class="timeline">
     <div class="tl-item">
       <div class="tl-dot"></div>
+      <div class="tl-date">12.01-04</div>
+      <div class="tl-title">初/中级医生培训 + 医助基础</div>
+      <div class="tl-desc">各阶段医生分层培训，医助角色初步定位</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
       <div class="tl-date">12.06</div>
       <div class="tl-title">皮肤影像设备选型讨论会</div>
-      <div class="tl-desc">评估400万+高端设备、90万中端设备、30万入门设备</div>
+      <div class="tl-desc">评估400万+高端/60万中端/16万经济三方案；光学vs数码成像讨论；面积计算误差(设备&lt;5% vs 人工50%)；分期命名争议</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.08</div>
       <div class="tl-title">临床接诊与沟通复盘</div>
-      <div class="tl-desc">回放实际接诊录像，逐段分析医患沟通问题</div>
+      <div class="tl-desc">12岁口唇白癜风男孩接诊录像逐段复盘；八大问题逐一纠正：语速降四分之一、照片左右对比标准、诊断八步顺序、收费话术（"有效再贵不叫过度"）</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.09</div>
       <div class="tl-title">环境·沟通·安全·流程综合复盘</div>
-      <div class="tl-desc">医院环境、火疗安全、知情同意、知情同意风险告知</div>
+      <div class="tl-desc">医院环境五感设计(颜色/温湿度)；火疗6层安全防护；US诊所模式借鉴(1医+4-5房+护士团)；风险沟通——两害取其轻</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.11</div>
       <div class="tl-title">治疗流程全链路复盘</div>
-      <div class="tl-desc">从伍德灯到离院，逐环节厘清谁讲什么、怎么讲</div>
+      <div class="tl-desc">23段视频/4.5h最实操；各环节精准定位（诊室讲"是什么"/治疗室讲"怎么做"/缴费讲"值不值"）；伍德灯话术；医助授权；光斑收费争议</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.13</div>
       <div class="tl-title">管理专题</div>
-      <div class="tl-desc">患者分类、预约排程、疗效评估、培训落地、收费策略</div>
+      <div class="tl-desc">患者分类标签(初诊/复诊/检查/开药/治疗/组合型)；疗效评估标签(恶化单独列出)；预约精确到分钟；信息采集在家填(话术)；行为模拟培训；语速控制；抽血规范；定价策略</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.15</div>
       <div class="tl-title">培训专题全流程</div>
-      <div class="tl-desc">人员参会率、医生规范、AI工具（DeepSeek）、满意度改革</div>
+      <div class="tl-desc">参会率4阶段管理；重庆公立医院案例(缺席扣钱/手机扣分→两月无违纪)；DeepSeek培训应用；满意度改革(问具体行为)；308话术改进案例；火疗硬防呆安全设计</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.16</div>
       <div class="tl-title">医生8个问题沟通复盘</div>
-      <div class="tl-desc">随诊复盘，重点演练"这是什么病"和"诱因是什么"</div>
+      <div class="tl-desc">教授随诊复盘；8个问题前两个(什么病/为什么得病)话术演练；诱因追问技巧演示(引导式询问法)；停药后复发案例(情感诱因)；收费沟通"道"</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.18</div>
-      <div class="tl-title">医助培训</div>
-      <div class="tl-desc">医助从辅助转型前场主力——检查/收费/治疗/离院全流程沟通</div>
+      <div class="tl-title">医助培训——前场主力转型</div>
+      <div class="tl-desc">流程改造(看3次医生→看1次)；伍德灯完整话术+微循环三种沟通方法+化验检查通俗化+C3/C4弹药比喻；国产vs进口308对比；全身检查与自尊保护；信息系统3分钟报修</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.19</div>
-      <div class="tl-title">护理培训（基础）</div>
-      <div class="tl-desc">VD3/T细胞机制、免疫系统比喻、308/311话术、操作SOP</div>
+      <div class="tl-title">护理培训（免疫基础+操作SOP）</div>
+      <div class="tl-desc">VD3/T细胞机制；免疫军队比喻(边防巡逻队/特种部队)；炎症四/五征；308/311通俗话术(狙击枪/地毯式轰炸)；中医塌渍三句话说清楚；操作SOP(熏蒸/光疗/卡扣)</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.20</div>
       <div class="tl-title">诱因管理专题</div>
-      <div class="tl-desc">睡眠（1890万人数据）、暴晒（40%相关）、肥胖（300%-830%风险）</div>
+      <div class="tl-desc">睡眠(1890万人/低50%风险/自身对照/玩手机首位原因)；暴晒(40%白癜风相关/个体化方案)；肥胖(BMI≥28风险增300%-830%)；厨房奶酪安全模型</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.22</div>
-      <div class="tl-title">设备采购专题</div>
-      <div class="tl-desc">皮肤镜影像系统（60万 vs 16万）、流式细胞仪（700万）评审</div>
+      <div class="tl-title">设备采购评审会</div>
+      <div class="tl-desc">皮肤镜影像系统60万vs16万评审(速度测试/成本回收/合同谈判)；流式细胞仪700万评估(教授谨慎)；采购科学四步法；教授方法论总结</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.23</div>
-      <div class="tl-title">市场营销专题</div>
-      <div class="tl-desc">短视频引流、搜索词条、对比图投放、线上回复、费用沟通</div>
+      <div class="tl-title">线上市场营销专题</div>
+      <div class="tl-desc">搜索词条优化；对比图投放策略；模拟患者全流程跟踪发现客服机械；费用透明化(平均费用≠固定价)；董事长亲自督战；线上线下一致原则</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.24</div>
       <div class="tl-title">人本位医疗理论体系</div>
-      <div class="tl-desc">四大特性、诊断四要素、好医生标准——整个12月的理论基石</div>
+      <div class="tl-desc">三种医疗模式；四大特性(感受性/双向性/局促性/多变性)；诊断四要素(真实/全面/及时/量化/动态)；好医生标准(专业+负责+一视同仁)；首富案例(两周11人/110万)</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.26</div>
       <div class="tl-title">人本位护理培训</div>
-      <div class="tl-desc">南丁格尔精神、观察者/评估者角色、早期康复、医疗的专业性</div>
+      <div class="tl-desc">南丁格尔(44%→2%)；护士=哨兵+情报员；早期下地(86岁心衰骨折术后一天站起)；护理独立学科；心理护理行动胜言语；医疗不是服务</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.27</div>
       <div class="tl-title">医疗与护理案例实战</div>
-      <div class="tl-desc">临床推理案例、服务本质、成本控制、团队协作</div>
+      <div class="tl-desc">术后恶心呕吐推理案例；服务本质(患者感受做道理)；成本控制(病号服案例)；团队协作vs个人英雄主义；护理三大使命</div>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
       <div class="tl-date">12.29</div>
       <div class="tl-title">岗位职责专题</div>
-      <div class="tl-desc">16个岗位的职责界定——从战略定位到部门细则</div>
+      <div class="tl-desc">16个岗位职责界定；医患沟通评估标准(患者能复述算数)；护理独立学科地位；常规项目按时/急诊半小时出报告；病案管理缺失(目前无人管)</div>
     </div>
     <div class="tl-item">
-      <div class="tl-dot"></div>
-      <div class="tl-date">12.30</div>
-      <div class="tl-title" style="font-weight:700;color:var(--accent)">人本位医疗管理篇 · 收官</div>
-      <div class="tl-desc">科学管理 vs 经验管理、五大管理维度、管理闭环——整个系列收官</div>
+      <div class="tl-dot" style="border-color:var(--accent);background:var(--accent)"></div>
+      <div class="tl-date" style="font-weight:700;color:var(--accent)">12.30</div>
+      <div class="tl-title" style="font-weight:700;color:var(--accent)">人本位医疗管理篇 · 收官之作</div>
+      <div class="tl-desc">科学管理vs经验管理；五大管理维度(层级/系统/个性/规范/流程/闭环)；三驾马车(目标/培训/考核)；管理体系全景图；"所有方法都教给你们了"</div>
     </div>
   </div>
 </section>
@@ -860,10 +1878,10 @@
 <footer>
   <p>张中南教授 · 人本位医疗培训体系 · 2025年12月 · 博润医疗集团</p>
   <p style="margin-top:4px;opacity:.7">18个培训日 · 200+段教学视频 · 涵盖理论 · 临床 · 护理 · 管理四大板块</p>
+  <p style="margin-top:16px;opacity:.5">完整详细版 · 包含全部具体数据 · 案例 · 话术 · 流程规范</p>
 </footer>
 
 <script>
-// Sticky nav active state
 const nav = document.getElementById('topNav');
 const links = nav.querySelectorAll('a');
 const sections = [];
